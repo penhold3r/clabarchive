@@ -14,8 +14,8 @@ export function categoryPage(category: Category, tutorials: Tutorial[], page = 1
         <lt-text variant="subtitle" tag="h3">${t.title}</lt-text>
         <div class="tutorial-meta">
           <lt-avatar name="${t.author}" size="xs" color="primary"></lt-avatar>
-          <span class="meta-text">${t.author}</span>
-          <span class="meta-text">${formatViews(t.views)} visitas</span>
+          <lt-text variant="body-sm" class="meta-text">${t.author}</lt-text>
+          <lt-text variant="body-sm" class="meta-text">${formatViews(t.views)} visitas</lt-text>
         </div>
       </lt-surface>
     </a>
@@ -47,15 +47,25 @@ export function categoryPage(category: Category, tutorials: Tutorial[], page = 1
   });
 }
 
-export function categoriesPage(categories: Category[]): string {
-  const cards = categories.map((cat) => `
-    <a href="/categoria/${cat.slug}" class="category-card">
-      <lt-surface elevation="1" appearance="outlined" class="card-surface">
-        <lt-text variant="h6" tag="h3">${cat.name}</lt-text>
-        <lt-badge variant="secondary">${cat.count} tutoriales</lt-badge>
-      </lt-surface>
-    </a>
-  `).join('');
+export function categoriesPage(categories: Category[], byCategory?: Map<string, Tutorial[]>): string {
+  const cards = categories.map((cat) => {
+    const topTutorials = byCategory?.get(cat.slug)?.slice(0, 2) ?? [];
+    const previews = topTutorials.length > 0 ? `
+      <ul class="category-preview">
+        ${topTutorials.map((t) => `<li>${t.title}</li>`).join('')}
+      </ul>
+    ` : '';
+
+    return `
+      <a href="/categoria/${cat.slug}" class="category-card">
+        <lt-surface elevation="1" appearance="outlined" class="card-surface">
+          <lt-text variant="h6" tag="h3">${cat.name}</lt-text>
+          ${previews}
+          <lt-badge variant="secondary">${cat.count} tutoriales</lt-badge>
+        </lt-surface>
+      </a>
+    `;
+  }).join('');
 
   const content = `
     <section class="section">

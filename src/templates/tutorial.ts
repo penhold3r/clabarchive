@@ -82,11 +82,11 @@ export function tutorialPage(tutorial: Tutorial): string {
       <lt-divider></lt-divider>
 
       <footer class="tutorial-footer">
-        <lt-link href="${tutorial.originalUrl}" target="_blank" rel="noopener">
-          Ver en Cristalab
-        </lt-link>
         <lt-link href="/categoria/${tutorial.category}">
-          ← Volver a ${tutorial.categoryName}
+          Volver a ${tutorial.categoryName}
+        </lt-link>
+        <lt-link href="${tutorial.originalUrl}" target="_blank" rel="noopener">
+          Ver original en Cristalab
         </lt-link>
       </footer>
     </article>

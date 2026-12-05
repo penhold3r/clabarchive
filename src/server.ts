@@ -6,6 +6,7 @@ import { categoryPage, categoriesPage } from './templates/category.js';
 import { tutorialPage } from './templates/tutorial.js';
 import { searchPage } from './templates/search.js';
 import { aboutPage } from './templates/about.js';
+import { layout } from './templates/layout.js';
 import { livereloadEndpoint, watchForChanges } from './livereload.js';
 
 const PORT = process.env.PORT ? parseInt(process.env.PORT) : 3001;
@@ -34,7 +35,7 @@ app.use('/static', express.static(path.join(ROOT, 'public'), {
 app.use('/static/images', express.static(path.join(CONTENT_DIR, 'images')));
 
 app.get('/', (_req, res) => {
-  res.type('html').send(homePage(site.categories, site.tutorials));
+  res.type('html').send(homePage(site.categories, site.tutorials, site.byCategory));
 });
 
 app.get('/acerca', (_req, res) => {
@@ -42,7 +43,7 @@ app.get('/acerca', (_req, res) => {
 });
 
 app.get('/categorias', (_req, res) => {
-  res.type('html').send(categoriesPage(site.categories));
+  res.type('html').send(categoriesPage(site.categories, site.byCategory));
 });
 
 app.get('/categoria/:slug/p/:page', handleCategory);
@@ -52,7 +53,7 @@ function handleCategory(req: express.Request, res: express.Response) {
   const tutorials = site.byCategory.get(req.params.slug);
   const category = site.categories.find((c) => c.slug === req.params.slug);
   if (!tutorials || !category) {
-    res.status(404).type('html').send('<h1>Categoría no encontrada</h1>');
+    res.status(404).type('html').send(notFoundPage('Categoría no encontrada', 'Esta categoría no existe en el archivo.'));
     return;
   }
   const page = Math.max(1, parseInt(req.params.page || req.query.p as string) || 1);
@@ -63,7 +64,7 @@ app.get('/tutorial/:category/:slug', (req, res) => {
   const key = `${req.params.category}/${req.params.slug}`;
   const tutorial = site.bySlug.get(key);
   if (!tutorial) {
-    res.status(404).type('html').send('<h1>Tutorial no encontrado</h1>');
+    res.status(404).type('html').send(notFoundPage('Tutorial no encontrado', 'Este tutorial no existe en el archivo.'));
     return;
   }
   res.type('html').send(tutorialPage(tutorial));
@@ -76,11 +77,31 @@ app.get('/buscar', (req, res) => {
     return;
   }
   const results = site.tutorials.filter((t) =>
-    t.title.toLowerCase().includes(query) ||
-    t.content.toLowerCase().includes(query) ||
-    t.author.toLowerCase().includes(query)
+    String(t.title ?? '').toLowerCase().includes(query) ||
+    String(t.content ?? '').toLowerCase().includes(query) ||
+    String(t.author ?? '').toLowerCase().includes(query)
   ).slice(0, 50);
   res.type('html').send(searchPage(req.query.q as string, results));
+});
+
+function notFoundPage(title: string, message: string): string {
+  const content = `
+    <div class="error-page">
+      <lt-text variant="display-sm" tag="h1">404</lt-text>
+      <lt-text variant="h4" tag="h2">${title}</lt-text>
+      <lt-text variant="body" tag="p">${message}</lt-text>
+      <div class="error-actions">
+        <lt-link href="/">Volver al inicio</lt-link>
+        <lt-link href="/categorias">Explorar categorías</lt-link>
+        <lt-link href="/buscar">Buscar tutoriales</lt-link>
+      </div>
+    </div>
+  `;
+  return layout(title, content);
+}
+
+app.use((_req, res) => {
+  res.status(404).type('html').send(notFoundPage('Página no encontrada', 'Esta página no existe en el archivo.'));
 });
 
 app.listen(PORT, () => {

@@ -6,6 +6,7 @@ import { categoryPage, categoriesPage } from '../src/templates/category.js';
 import { tutorialPage } from '../src/templates/tutorial.js';
 import { searchPage } from '../src/templates/search.js';
 import { aboutPage } from '../src/templates/about.js';
+import { layout } from '../src/templates/layout.js';
 
 process.env.NODE_ENV = 'production';
 
@@ -72,7 +73,7 @@ async function build(): Promise<void> {
   let pages = 0;
 
   // Home
-  write(path.join(DIST, 'index.html'), homePage(site.categories, site.tutorials));
+  write(path.join(DIST, 'index.html'), homePage(site.categories, site.tutorials, site.byCategory));
   pages++;
 
   // About
@@ -80,7 +81,7 @@ async function build(): Promise<void> {
   pages++;
 
   // Categories index
-  write(path.join(DIST, 'categorias', 'index.html'), categoriesPage(site.categories));
+  write(path.join(DIST, 'categorias', 'index.html'), categoriesPage(site.categories, site.byCategory));
   pages++;
 
   // Search index (JSON for client-side search)
@@ -96,6 +97,22 @@ async function build(): Promise<void> {
 
   // Search page
   write(path.join(DIST, 'buscar', 'index.html'), searchPage('', []));
+  pages++;
+
+  // 404 page
+  const notFoundContent = `
+    <div class="error-page">
+      <lt-text variant="display-sm" tag="h1">404</lt-text>
+      <lt-text variant="h4" tag="h2">Página no encontrada</lt-text>
+      <lt-text variant="body" tag="p">Esta página no existe en el archivo.</lt-text>
+      <div class="error-actions">
+        <lt-link href="/">Volver al inicio</lt-link>
+        <lt-link href="/categorias">Explorar categorías</lt-link>
+        <lt-link href="/buscar">Buscar tutoriales</lt-link>
+      </div>
+    </div>
+  `;
+  write(path.join(DIST, '404.html'), layout('Página no encontrada', notFoundContent));
   pages++;
 
   // Each category with pagination

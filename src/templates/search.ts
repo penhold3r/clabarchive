@@ -15,19 +15,25 @@ function serverSearchPage(query: string, results: Tutorial[]): string {
 
   const content = `
     <section class="section">
-      <lt-text variant="h3" tag="h1">Buscar: "${escapeHtml(query)}"</lt-text>
-      <lt-text variant="body-lg" class="section-subtitle">${results.length} resultado${results.length !== 1 ? 's' : ''}</lt-text>
+      <lt-text variant="h3" tag="h1">Resultados para "${escapeHtml(query)}"</lt-text>
+      <lt-text variant="body-lg" class="section-subtitle">${results.length} tutorial${results.length !== 1 ? 'es' : ''} encontrado${results.length !== 1 ? 's' : ''}</lt-text>
       ${results.length > 0 ? `
         <div class="tutorial-grid">
           ${resultCards}
         </div>
       ` : `
-        <lt-text variant="body" class="empty-state">No se encontraron tutoriales para "${escapeHtml(query)}".</lt-text>
+        <div class="empty-state">
+          <lt-text variant="body">No se encontraron tutoriales para "${escapeHtml(query)}".</lt-text>
+          <lt-text variant="body-sm" class="empty-state-hint">Probá con otro término o explorá por categoría.</lt-text>
+          <div class="empty-state-actions">
+            <lt-link href="/categorias">Ver categorías</lt-link>
+          </div>
+        </div>
       `}
     </section>
   `;
 
-  return layout(`Buscar: ${query}`, content);
+  return layout(`Resultados: ${query}`, content);
 }
 
 function clientSearchPage(query: string, results: Tutorial[]): string {
@@ -35,8 +41,8 @@ function clientSearchPage(query: string, results: Tutorial[]): string {
 
   const content = `
     <section class="section">
-      <lt-text variant="h3" tag="h1" id="search-title">${query ? `Buscar: "${escapeHtml(query)}"` : 'Buscar tutoriales'}</lt-text>
-      <lt-text variant="body-lg" class="section-subtitle" id="search-count">${hasServerResults ? `${results.length} resultado${results.length !== 1 ? 's' : ''}` : ''}</lt-text>
+      <lt-text variant="h3" tag="h1" id="search-title">${query ? `Resultados para "${escapeHtml(query)}"` : 'Buscar tutoriales'}</lt-text>
+      <lt-text variant="body-lg" class="section-subtitle" id="search-count">${hasServerResults ? `${results.length} tutorial${results.length !== 1 ? 'es' : ''} encontrado${results.length !== 1 ? 's' : ''}` : ''}</lt-text>
       <div class="tutorial-grid" id="search-results">
         ${hasServerResults ? renderCards(results) : ''}
       </div>
@@ -58,12 +64,12 @@ function clientSearchPage(query: string, results: Tutorial[]): string {
                      e.a.toLowerCase().indexOf(lower) !== -1;
             }).slice(0, 50);
 
-            document.getElementById('search-title').innerHTML = 'Buscar: "' + esc(q) + '"';
-            document.getElementById('search-count').textContent = hits.length + ' resultado' + (hits.length !== 1 ? 's' : '');
+            document.getElementById('search-title').innerHTML = 'Resultados para "' + esc(q) + '"';
+            document.getElementById('search-count').textContent = hits.length + ' tutorial' + (hits.length !== 1 ? 'es' : '') + ' encontrado' + (hits.length !== 1 ? 's' : '');
 
             var grid = document.getElementById('search-results');
             if (hits.length === 0) {
-              grid.innerHTML = '<lt-text variant="body" class="empty-state">No se encontraron tutoriales para "' + esc(q) + '".</lt-text>';
+              grid.innerHTML = '<div class="empty-state"><lt-text variant="body">No se encontraron tutoriales para "' + esc(q) + '".</lt-text><lt-text variant="body-sm" class="empty-state-hint">Probá con otro término o explorá por categoría.</lt-text><div class="empty-state-actions"><lt-link href="/categorias">Ver categorías</lt-link></div></div>';
               return;
             }
             grid.innerHTML = hits.map(function(e) {
@@ -87,7 +93,7 @@ function clientSearchPage(query: string, results: Tutorial[]): string {
     </script>
   `;
 
-  return layout(query ? `Buscar: ${query}` : 'Buscar', content);
+  return layout(query ? `Resultados: ${query}` : 'Buscar', content);
 }
 
 function renderCards(results: Tutorial[]): string {
