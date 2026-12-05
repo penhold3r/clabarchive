@@ -45,16 +45,19 @@ app.get('/categorias', (_req, res) => {
   res.type('html').send(categoriesPage(site.categories));
 });
 
-app.get('/categoria/:slug', (req, res) => {
+app.get('/categoria/:slug/p/:page', handleCategory);
+app.get('/categoria/:slug', handleCategory);
+
+function handleCategory(req: express.Request, res: express.Response) {
   const tutorials = site.byCategory.get(req.params.slug);
   const category = site.categories.find((c) => c.slug === req.params.slug);
   if (!tutorials || !category) {
     res.status(404).type('html').send('<h1>Categoría no encontrada</h1>');
     return;
   }
-  const page = Math.max(1, parseInt(req.query.p as string) || 1);
+  const page = Math.max(1, parseInt(req.params.page || req.query.p as string) || 1);
   res.type('html').send(categoryPage(category, tutorials, page));
-});
+}
 
 app.get('/tutorial/:category/:slug', (req, res) => {
   const key = `${req.params.category}/${req.params.slug}`;

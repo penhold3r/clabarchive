@@ -25,7 +25,8 @@ export function categoryPage(category: Category, tutorials: Tutorial[], page = 1
     <lt-pagination page="${page}" total-pages="${totalPages}" class="category-pagination"></lt-pagination>
     <script>
       document.querySelector('.category-pagination')?.addEventListener('change', (e) => {
-        location.href = '/categoria/${category.slug}?p=' + e.detail.page;
+        const p = e.detail.page;
+        location.href = p === 1 ? '/categoria/${category.slug}' : '/categoria/${category.slug}/p/' + p;
       });
     </script>
   ` : '';
