@@ -1,0 +1,33 @@
+{
+  "name": "clabarchive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "tsx scripts/scrape.ts",
+    "bundle:latty": "tsx scripts/bundle-latty.ts",
+    "dev": "tsx scripts/bundle-latty.ts && tsx watch src/server.ts",
+    "build": "tsx scripts/build-static.ts",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@latty-ds/tokens": "^1.7.0",
+    "@latty-ds/web": "^1.7.0",
+    "express": "^5.1.0",
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.11.1",
+    "marked": "^15.0.6",
+    "marked-highlight": "^2.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.2",
+    "@types/node": "^22.15.0",
+    "cheerio": "^1.0.0",
+    "esbuild": "^0.28.2",
+    "iconv-lite": "^0.6.3",
+    "tsx": "^4.19.4",
+    "turndown": "^7.2.0",
+    "typescript": "^5.8.3"
+  }
+}
