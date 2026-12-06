@@ -54,13 +54,23 @@ export function layout(
       <lt-link href="/categorias">Categorías</lt-link>
       <lt-link href="/acerca">Acerca de</lt-link>
     </nav>
-    <button class="nav-toggle" aria-label="Menú" aria-expanded="false" onclick="document.getElementById('main-nav').classList.toggle('nav-open');this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')==='false')">
+    <button class="nav-toggle" aria-label="Menú" onclick="document.getElementById('mobile-nav').toggle()">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
     <form action="/buscar" method="get" class="utility-search" role="search" aria-label="Buscar tutoriales">
       <input type="search" name="q" placeholder="Buscar tutoriales…" autocomplete="off">
     </form>
   </header>
+
+  <lt-sidepanel id="mobile-nav" anchor="start" label="Menú" size="280px" backdrop-blur class="mobile-nav">
+    <nav class="mobile-nav-links">
+      <lt-link href="/" class="mobile-nav-item"><lt-text variant="body">Inicio</lt-text></lt-link>
+      <lt-link href="/categorias" class="mobile-nav-item"><lt-text variant="body">Categorías</lt-text></lt-link>
+      <lt-link href="/acerca" class="mobile-nav-item"><lt-text variant="body">Acerca de</lt-text></lt-link>
+    </nav>
+    <lt-divider></lt-divider>
+    <lt-text variant="caption" class="mobile-nav-footer">Archivo de Cristalab.com</lt-text>
+  </lt-sidepanel>
 
   ${options?.titleBand || ""}
   ${mainContent}
