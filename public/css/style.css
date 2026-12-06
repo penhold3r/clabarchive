@@ -1240,6 +1240,18 @@ lt-link::part(base) {
 		display: none;
 	}
 
+	.archive-title::part(base) {
+		font-size: clamp(2rem, 12vw, 3.5rem);
+	}
+
+	.cat-hero-name::part(base) {
+		font-size: clamp(1.75rem, 10vw, 3rem);
+	}
+
+	.title-band-title::part(base) {
+		font-size: clamp(1.25rem, 5vw, 1.75rem);
+	}
+
 	.cat-band {
 		grid-template-columns: 2.5rem 1fr auto;
 		padding: 1rem;
