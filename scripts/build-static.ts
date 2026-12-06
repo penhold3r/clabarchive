@@ -1,3 +1,4 @@
+import './production-env.js';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { loadContent } from '../src/index.js';
@@ -7,8 +8,7 @@ import { tutorialPage } from '../src/templates/tutorial.js';
 import { searchPage } from '../src/templates/search.js';
 import { aboutPage } from '../src/templates/about.js';
 import { layout } from '../src/templates/layout.js';
-
-process.env.NODE_ENV = 'production';
+import { normalizeBase, applyBasePathToDir } from './base-path.js';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
@@ -16,6 +16,7 @@ const CONTENT_DIR = path.join(ROOT, 'content');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 
 const PAGE_SIZE = 30;
+const BASE_PATH = normalizeBase(process.env.BASE_PATH);
 
 function write(filePath: string, content: string): void {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
@@ -50,7 +51,7 @@ async function build(): Promise<void> {
   const jsDir = path.join(DIST, 'static', 'js');
   fs.mkdirSync(jsDir, { recursive: true });
   await esbuild({
-    entryPoints: [path.join(ROOT, 'node_modules', '@latty-ds', 'web', 'dist', 'index.js')],
+    entryPoints: [path.join(ROOT, 'scripts', 'latty-entry.ts')],
     bundle: true,
     format: 'esm',
     outfile: path.join(jsDir, 'latty.js'),
@@ -143,6 +144,13 @@ async function build(): Promise<void> {
     pages++;
   }
   console.log(`Built ${site.tutorials.length} tutorials`);
+
+  // GitHub Pages: skip Jekyll processing and serve under a subpath when BASE_PATH is set
+  write(path.join(DIST, '.nojekyll'), '');
+  if (BASE_PATH) {
+    const changed = applyBasePathToDir(DIST, BASE_PATH);
+    console.log(`Applied base path ${BASE_PATH} to ${changed} HTML files`);
+  }
 
   console.log(`\n========================`);
   console.log(`Done: ${pages} pages → dist/`);
