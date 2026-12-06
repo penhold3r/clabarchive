@@ -48,7 +48,7 @@ export function layout(
   <a href="#main" class="skip-link">Ir al contenido</a>
 
   <header class="utility-bar">
-    <lt-icon-button icon="menu" label="Menú" appearance="ghost" size="sm" class="nav-toggle" onclick="document.getElementById('mobile-nav').toggle()"></lt-icon-button>
+    <lt-icon-button icon="menu" label="Menú" appearance="ghost" size="sm" class="nav-toggle" id="nav-toggle-btn"></lt-icon-button>
     <lt-link href="/" class="utility-logo">ClabArchive</lt-link>
     <nav class="utility-nav" id="main-nav">
       <lt-link href="/">Inicio</lt-link>
@@ -60,7 +60,7 @@ export function layout(
     </form>
   </header>
 
-  <lt-sidepanel id="mobile-nav" anchor="start" label="Menú" size="280px" backdrop-blur class="mobile-nav">
+  <lt-sidepanel id="mobile-nav" anchor="start" size="280px" backdrop-blur aria-label="Menú de navegación" class="mobile-nav">
     <nav class="mobile-nav-links">
       <lt-link href="/" class="mobile-nav-item"><lt-text variant="body">Inicio</lt-text></lt-link>
       <lt-link href="/categorias" class="mobile-nav-item"><lt-text variant="body">Categorías</lt-text></lt-link>
@@ -79,6 +79,7 @@ export function layout(
   </footer>
 
   <script type="module" src="/static/js/latty.js${BUST}"></script>
+  <script>document.getElementById('nav-toggle-btn')?.addEventListener('click', function() { document.getElementById('mobile-nav')?.toggle(); });</script>
   ${DEV ? livereloadScript : ""}
 </body>
 </html>`;
