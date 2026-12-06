@@ -48,13 +48,13 @@ export function layout(
   <a href="#main" class="skip-link">Ir al contenido</a>
 
   <header class="utility-bar">
+    <lt-icon-button icon="menu" label="Menú" appearance="ghost" size="sm" class="nav-toggle" onclick="document.getElementById('mobile-nav').toggle()"></lt-icon-button>
     <lt-link href="/" class="utility-logo">ClabArchive</lt-link>
     <nav class="utility-nav" id="main-nav">
       <lt-link href="/">Inicio</lt-link>
       <lt-link href="/categorias">Categorías</lt-link>
       <lt-link href="/acerca">Acerca de</lt-link>
     </nav>
-    <lt-icon-button icon="menu" label="Menú" appearance="ghost" size="sm" class="nav-toggle" onclick="document.getElementById('mobile-nav').toggle()"></lt-icon-button>
     <form action="/buscar" method="get" class="utility-search" role="search" aria-label="Buscar tutoriales">
       <input type="search" name="q" placeholder="Buscar tutoriales…" autocomplete="off">
     </form>

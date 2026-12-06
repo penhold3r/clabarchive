@@ -214,7 +214,7 @@ lt-link::part(base) {
 
 .nav-toggle {
 	display: none;
-	margin-left: 0.75rem;
+	margin-right: 0.5rem;
 }
 .nav-toggle::part(base) {
 	color: var(--lt-text-on-primary);
