@@ -34,8 +34,8 @@ export function homePage(categories: Category[], featured: Tutorial[], byCategor
 		<section class="archive-hero">
 			<div class="archive-hero-inner">
 				<lt-text variant="display-2xl" class="archive-count">${totalTutorials}</lt-text>
-				<lt-text variant="display-2xl" as="h1" class="archive-title">ClabArchive</lt-text>
-				<lt-text variant="lead" as="p" class="archive-sub">Tutoriales de <a href="https://www.cristalab.com" target="_blank" rel="noopener" class="archive-link">Cristalab</a>, preservando el conocimiento de la comunidad latinoamericana de desarrollo web y diseño.</lt-text>
+				<h1 class="sr-only">ClabArchive</h1>
+				<lt-text variant="h1" as="p" class="archive-sub">Tutoriales de <a href="https://www.cristalab.com" target="_blank" rel="noopener" class="archive-link">Cristalab</a>, preservando el conocimiento de la comunidad latinoamericana de desarrollo web y diseño.</lt-text>
 			</div>
 		</section>
 

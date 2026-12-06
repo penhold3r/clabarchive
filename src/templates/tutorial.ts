@@ -90,10 +90,10 @@ export function tutorialPage(tutorial: Tutorial, ctx?: TutorialContext): string 
 			<lt-link href="/categoria/${tutorial.category}" class="title-band-cat"><lt-text variant="overline">${escapeHtml(tutorial.categoryName)}</lt-text></lt-link>
 			<lt-text variant="display-lg" as="h1" class="title-band-title">${escapeHtml(tutorial.title)}</lt-text>
 			<div class="title-band-meta">
-				<lt-text variant="body-sm" class="meta-author">${escapeHtml(tutorial.author)}</lt-text>
-				${formattedDate ? `<lt-text variant="body-sm">${formattedDate}</lt-text>` : ''}
-				<lt-text variant="body-sm" class="meta-views">${formattedViews} vistas</lt-text>
-				${tutorial.originalUrl ? `<a href="${escapeHtml(tutorial.originalUrl)}" target="_blank" rel="noopener" class="meta-original"><lt-text variant="overline">Ver original ↗</lt-text></a>` : ''}
+				<span class="meta-item"><lt-icon name="user" size="inherit"></lt-icon><lt-text variant="body-sm" class="meta-author">${escapeHtml(tutorial.author)}</lt-text></span>
+				${formattedDate ? `<span class="meta-item"><lt-icon name="calendar" size="inherit"></lt-icon><lt-text variant="body-sm">${formattedDate}</lt-text></span>` : ''}
+				<span class="meta-item meta-item-views"><lt-icon name="eye-open" size="inherit"></lt-icon><lt-text variant="body-sm" class="meta-views">${formattedViews} vistas</lt-text></span>
+				${tutorial.originalUrl ? `<a href="${escapeHtml(tutorial.originalUrl)}" target="_blank" rel="noopener" class="meta-original"><lt-text variant="overline">Ver original</lt-text><lt-icon name="external" size="inherit"></lt-icon></a>` : ''}
 			</div>
 		</div>
 	</div>`;
@@ -109,13 +109,13 @@ export function tutorialPage(tutorial: Tutorial, ctx?: TutorialContext): string 
 	const authorHtml = `
 		<div class="ctx-section">
 			<lt-text variant="overline" class="ctx-label">Autor</lt-text>
-			<lt-surface appearance="filled" class="ctx-author">
+<div class="ctx-author">
 				<lt-avatar shape="square" size="sm" class="ctx-author-avatar">${escapeHtml(String(tutorial.author || '??').substring(0, 2).toUpperCase())}</lt-avatar>
-				<div>
+				<div class="ctx-author-text">
 					<lt-text variant="body" class="ctx-author-name">${escapeHtml(tutorial.author)}</lt-text>
 					${ctx ? `<lt-text variant="caption" class="ctx-author-count">${ctx.authorCount} tutorial${ctx.authorCount !== 1 ? 'es' : ''} en el archivo</lt-text>` : ''}
 				</div>
-			</lt-surface>
+			</div>
 		</div>`;
 
 	const relatedHtml = ctx && ctx.related.length > 0 ? `
@@ -128,7 +128,7 @@ export function tutorialPage(tutorial: Tutorial, ctx?: TutorialContext): string 
 
 	const backLink = `
 		<div class="ctx-section ctx-back">
-			<lt-link href="/categoria/${tutorial.category}" class="ctx-back-link">← ${escapeHtml(tutorial.categoryName)}</lt-link>
+			<lt-button href="/categoria/${tutorial.category}" appearance="ghost" variant="primary" size="sm" icon-start="arrow-left">${escapeHtml(tutorial.categoryName)}</lt-button>
 		</div>`;
 
 	const contextPanel = `${tocHtml}${authorHtml}${relatedHtml}${backLink}`;

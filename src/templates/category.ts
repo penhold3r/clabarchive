@@ -21,11 +21,22 @@ export function categoryPage(category: Category, tutorials: Tutorial[], page = 1
 	}).join('');
 
 	const pagination = totalPages > 1 ? `
-		<nav class="pagination" aria-label="Páginas">
-			${page > 1 ? `<a href="/categoria/${category.slug}${page > 2 ? '/p/' + (page - 1) : ''}" class="page-link">← Anterior</a>` : ''}
-			<span class="page-info">Página ${page} de ${totalPages}</span>
-			${page < totalPages ? `<a href="/categoria/${category.slug}/p/${page + 1}" class="page-link">Siguiente →</a>` : ''}
-		</nav>
+		<div class="pagination">
+			<lt-text variant="caption" class="page-info">Página ${page} de ${totalPages}</lt-text>
+			<lt-pagination data-base="/categoria/${category.slug}" page="${page}" total-pages="${totalPages}" size="sm"></lt-pagination>
+		</div>
+		<script>
+			(function () {
+				var labels = { navigation: 'Páginas', firstPage: 'Primera página', previousPage: 'Página anterior', nextPage: 'Página siguiente', lastPage: 'Última página', page: function (n) { return 'Página ' + n; } };
+				document.querySelectorAll('lt-pagination[data-base]').forEach(function (el) {
+					el.labels = labels;
+					el.addEventListener('change', function (e) {
+						var n = e.detail.page;
+						location.href = el.getAttribute('data-base') + (n > 1 ? '/p/' + n : '');
+					});
+				});
+			})();
+		</script>
 	` : '';
 
 	const content = `
@@ -43,7 +54,7 @@ export function categoryPage(category: Category, tutorials: Tutorial[], page = 1
 					<lt-text variant="overline">#</lt-text>
 					<lt-text variant="overline">Tutorial</lt-text>
 					<lt-text variant="overline">Autor</lt-text>
-					<lt-text variant="overline">Vistas</lt-text>
+					<lt-text variant="overline" class="idx-head-views">Vistas</lt-text>
 				</div>
 				<div class="idx-list">
 					${rows}

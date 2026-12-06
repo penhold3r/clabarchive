@@ -21,9 +21,11 @@ export function layout(
 		"Archivo de tutoriales de Cristalab, la comunidad latinoamericana de desarrollo web y diseño.";
 
 	const mainContent = options?.split
-		? `<div class="split">
-			<main class="reading" id="main">${content}</main>
-			<aside class="context-panel">${options.split}</aside>
+		? `<div class="split-wrapper">
+			<div class="split">
+				<main class="reading" id="main">${content}</main>
+				<aside class="context-panel"><div class="context-panel-sticky">${options.split}</div></aside>
+			</div>
 		</div>`
 		: options?.fullBleed
 			? `<main id="main">${content}</main>`
@@ -56,7 +58,7 @@ export function layout(
       <lt-link href="/acerca">Acerca de</lt-link>
     </nav>
     <form action="/buscar" method="get" class="utility-search" role="search" aria-label="Buscar tutoriales">
-      <input type="search" name="q" placeholder="Buscar tutoriales…" autocomplete="off">
+      <lt-textfield name="q" placeholder="Buscar tutoriales…" autocomplete="off" icon-start="search" size="sm" class="utility-search-field"></lt-textfield>
     </form>
   </header>
 
@@ -74,8 +76,12 @@ export function layout(
   ${mainContent}
 
   <footer class="site-footer">
-    <lt-divider></lt-divider>
-    <lt-text variant="caption">Archivo de <a href="https://www.cristalab.com" target="_blank" rel="noopener" class="footer-link">Cristalab.com</a> — Preservando el conocimiento de la comunidad latinoamericana de desarrollo web.</lt-text>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <lt-text variant="label" class="footer-name">ClabArchive</lt-text>
+        <lt-text variant="caption">Archivo de <a href="https://www.cristalab.com" target="_blank" rel="noopener" class="footer-link">Cristalab.com</a> — Preservando el conocimiento de la comunidad latinoamericana de desarrollo web.</lt-text>
+      </div>
+    </div>
   </footer>
 
   <script type="module" src="/static/js/latty.js${BUST}"></script>
