@@ -214,12 +214,10 @@ lt-link::part(base) {
 
 .nav-toggle {
 	display: none;
-	background: none;
-	border: none;
+	margin-left: 0.75rem;
+}
+.nav-toggle::part(base) {
 	color: var(--lt-text-on-primary);
-	cursor: pointer;
-	padding: 0.25rem;
-	margin-left: 1rem;
 }
 
 .utility-search {

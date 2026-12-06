@@ -54,9 +54,7 @@ export function layout(
       <lt-link href="/categorias">Categorías</lt-link>
       <lt-link href="/acerca">Acerca de</lt-link>
     </nav>
-    <button class="nav-toggle" aria-label="Menú" onclick="document.getElementById('mobile-nav').toggle()">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-    </button>
+    <lt-icon-button icon="menu" label="Menú" appearance="ghost" size="sm" class="nav-toggle" onclick="document.getElementById('mobile-nav').toggle()"></lt-icon-button>
     <form action="/buscar" method="get" class="utility-search" role="search" aria-label="Buscar tutoriales">
       <input type="search" name="q" placeholder="Buscar tutoriales…" autocomplete="off">
     </form>

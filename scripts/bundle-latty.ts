@@ -8,7 +8,7 @@ const outDir = path.join(ROOT, 'public', 'js');
 fs.mkdirSync(outDir, { recursive: true });
 
 await esbuild.build({
-  entryPoints: [path.join(ROOT, 'node_modules', '@latty-ds', 'web', 'dist', 'index.js')],
+  entryPoints: [path.join(ROOT, 'scripts', 'latty-entry.ts')],
   bundle: true,
   format: 'esm',
   outfile: path.join(outDir, 'latty.js'),
