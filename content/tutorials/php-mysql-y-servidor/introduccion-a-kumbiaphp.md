@@ -1,6 +1,6 @@
 ---
 title: "Introducción a KumbiaPHP"
-author: unknown
+author: henrystivens
 date: 2013-08-28
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

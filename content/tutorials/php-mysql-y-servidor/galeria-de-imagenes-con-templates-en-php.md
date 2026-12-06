@@ -1,6 +1,6 @@
 ---
 title: "Galería de imagenes con templates en PHP"
-author: unknown
+author: Maikel
 date: 2006-03-13
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

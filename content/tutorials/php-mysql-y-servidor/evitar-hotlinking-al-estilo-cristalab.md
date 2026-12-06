@@ -1,6 +1,6 @@
 ---
 title: "Evitar hotlinking al estilo Cristalab"
-author: unknown
+author: _CONEJO
 date: 2007-09-01
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

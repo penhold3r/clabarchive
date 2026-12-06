@@ -1,6 +1,6 @@
 ---
 title: "Convertir un Bitmap en botonera con Actionscript"
-author: unknown
+author: Teseo
 date: 2007-06-06
 category: flash-basico
 categoryName: "Flash Básico"

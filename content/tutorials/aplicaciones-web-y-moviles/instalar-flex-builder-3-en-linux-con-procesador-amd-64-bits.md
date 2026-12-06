@@ -1,6 +1,6 @@
 ---
 title: "Instalar Flex Builder 3 en Linux con procesador AMD 64 bits"
-author: unknown
+author: Kemmotar
 date: 2008-07-28
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

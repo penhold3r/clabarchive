@@ -1,6 +1,6 @@
 ---
 title: "Respaldar base de datos MySQL usando PHP"
-author: unknown
+author: pandurito
 date: 2011-06-15
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

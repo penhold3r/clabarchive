@@ -1,6 +1,6 @@
 ---
 title: "Crear una portada de la revista TIME en Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2009-02-02
 category: diseno-grafico
 categoryName: "Diseño gráfico"

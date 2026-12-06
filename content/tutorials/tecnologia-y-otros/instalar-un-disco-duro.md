@@ -1,6 +1,6 @@
 ---
 title: "Instalar un disco duro"
-author: unknown
+author: Wyrm
 date: 2009-08-08
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

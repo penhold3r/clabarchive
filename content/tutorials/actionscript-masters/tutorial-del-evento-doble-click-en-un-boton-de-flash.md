@@ -1,6 +1,6 @@
 ---
 title: "Tutorial del evento Doble Click en un botón de Flash"
-author: unknown
+author: _CONEJO
 date: 2004-08-19
 category: actionscript-masters
 categoryName: "Actionscript Masters"

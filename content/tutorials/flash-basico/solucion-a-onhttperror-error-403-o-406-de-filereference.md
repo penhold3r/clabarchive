@@ -1,6 +1,6 @@
 ---
 title: "Solución a onHTTPError, Error 403 o 406 de FileReference"
-author: unknown
+author: gersonm
 date: 2006-08-27
 category: flash-basico
 categoryName: "Flash Básico"

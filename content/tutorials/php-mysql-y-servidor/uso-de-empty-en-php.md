@@ -1,6 +1,6 @@
 ---
 title: "Uso de empty en PHP"
-author: unknown
+author: Maikel
 date: 2009-05-20
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

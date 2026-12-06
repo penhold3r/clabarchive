@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear tu propio feed RSS manualmente"
-author: [Ray]
+author: "[Ray]"
 date: 2009-02-24
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

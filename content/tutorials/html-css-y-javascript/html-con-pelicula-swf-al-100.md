@@ -1,6 +1,6 @@
 ---
 title: "HTML con pelicula SWF al 100%"
-author: unknown
+author: el_chejin
 date: 2008-04-29
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

@@ -1,6 +1,6 @@
 ---
 title: "Dibujar el logo de HTML5 con Canvas"
-author: unknown
+author: alejo8591
 date: 2012-02-11
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

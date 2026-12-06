@@ -1,6 +1,6 @@
 ---
 title: "Efecto de FadeIn y FadeOut en ActionScript 2"
-author: unknown
+author: Yekill
 date: 2008-08-12
 category: flash-basico
 categoryName: "Flash Básico"

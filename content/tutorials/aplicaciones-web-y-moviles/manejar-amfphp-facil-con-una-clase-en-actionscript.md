@@ -1,6 +1,6 @@
 ---
 title: "Manejar AMFPHP facil con una clase en Actionscript"
-author: unknown
+author: Maikel
 date: 2005-12-03
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

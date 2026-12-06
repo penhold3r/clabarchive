@@ -1,6 +1,6 @@
 ---
 title: "Recargar pagina al cerrar colorbox o nyroModal"
-author: unknown
+author: bucle_infinito
 date: 2010-02-22
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

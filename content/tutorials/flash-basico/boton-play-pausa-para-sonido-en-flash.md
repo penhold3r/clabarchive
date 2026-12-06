@@ -1,6 +1,6 @@
 ---
 title: "Boton Play-Pausa para sonido en flash"
-author: unknown
+author: Wanaya
 date: 2005-12-26
 category: flash-basico
 categoryName: "Flash Básico"

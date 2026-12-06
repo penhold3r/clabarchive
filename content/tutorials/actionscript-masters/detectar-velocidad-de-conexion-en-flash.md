@@ -1,6 +1,6 @@
 ---
 title: "Detectar velocidad de conexión en Flash"
-author: unknown
+author: dave73
 date: 2005-10-06
 category: actionscript-masters
 categoryName: "Actionscript Masters"

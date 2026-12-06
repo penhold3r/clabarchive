@@ -1,6 +1,6 @@
 ---
 title: "Fotografía Tilt-shift con Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2009-08-05
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

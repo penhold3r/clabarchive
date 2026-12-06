@@ -1,6 +1,6 @@
 ---
 title: "Colocar texto al lado del reloj en Windows XP"
-author: unknown
+author: Carloz
 date: 2008-01-14
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

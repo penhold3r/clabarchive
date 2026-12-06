@@ -1,6 +1,6 @@
 ---
 title: "Arrays Multidimensionales en ActionScript"
-author: unknown
+author: Carloz
 date: 2007-07-09
 category: flash-basico
 categoryName: "Flash Básico"

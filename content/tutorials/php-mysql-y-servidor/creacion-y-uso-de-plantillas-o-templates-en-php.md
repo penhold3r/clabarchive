@@ -1,6 +1,6 @@
 ---
 title: "Creación y uso de plantillas o templates en PHP"
-author: unknown
+author: Maikel
 date: 2005-11-07
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

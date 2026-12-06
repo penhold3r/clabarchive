@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear un plugin para WordPress"
-author: unknown
+author: Inyaka
 date: 2008-03-31
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

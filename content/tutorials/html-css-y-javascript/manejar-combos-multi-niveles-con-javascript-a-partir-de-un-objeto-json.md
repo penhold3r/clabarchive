@@ -1,6 +1,6 @@
 ---
 title: "Manejar combos multi-niveles con Javascript a partir de un objeto JSON"
-author: unknown
+author: hersonHN
 date: 2011-12-13
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

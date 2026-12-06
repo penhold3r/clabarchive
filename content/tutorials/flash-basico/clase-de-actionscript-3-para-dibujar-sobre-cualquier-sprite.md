@@ -1,6 +1,6 @@
 ---
 title: "Clase de Actionscript 3 para dibujar sobre cualquier Sprite"
-author: unknown
+author: Zandy
 date: 2009-10-13
 category: flash-basico
 categoryName: "Flash Básico"

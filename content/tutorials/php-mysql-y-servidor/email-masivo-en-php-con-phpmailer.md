@@ -1,6 +1,6 @@
 ---
 title: "Email másivo en PHP con PHPMailer"
-author: unknown
+author: nykos
 date: 2009-11-25
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

@@ -1,6 +1,6 @@
 ---
 title: "Impresión de alta calidad en papel común"
-author: unknown
+author: Skatos
 date: 2008-02-28
 category: diseno-grafico
 categoryName: "Diseño gráfico"

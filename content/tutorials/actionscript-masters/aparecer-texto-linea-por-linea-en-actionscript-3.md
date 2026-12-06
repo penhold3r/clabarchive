@@ -1,6 +1,6 @@
 ---
 title: "Aparecer texto linea por linea en Actionscript 3"
-author: unknown
+author: nazcaline
 date: 2009-06-26
 category: actionscript-masters
 categoryName: "Actionscript Masters"

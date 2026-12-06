@@ -1,6 +1,6 @@
 ---
 title: "Cómo hacer un efecto de Imagen burbujeante en Photoshop"
-author: unknown
+author: ChickenExecutor
 date: 2007-04-27
 category: diseno-grafico
 categoryName: "Diseño gráfico"

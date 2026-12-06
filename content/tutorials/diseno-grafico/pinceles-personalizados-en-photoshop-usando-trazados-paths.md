@@ -1,6 +1,6 @@
 ---
 title: "Pinceles personalizados en Photoshop usando trazados (paths)"
-author: unknown
+author: srm
 date: 2007-06-07
 category: diseno-grafico
 categoryName: "Diseño gráfico"

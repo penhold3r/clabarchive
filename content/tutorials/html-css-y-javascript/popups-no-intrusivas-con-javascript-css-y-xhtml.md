@@ -1,6 +1,6 @@
 ---
 title: "Popups no intrusivas con javascript, css y xhtml"
-author: unknown
+author: Aoyama
 date: 2006-12-20
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

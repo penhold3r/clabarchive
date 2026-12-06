@@ -1,6 +1,6 @@
 ---
 title: "Consejos para tomar buenas fotos: exposición"
-author: unknown
+author: Inyaka
 date: 2014-04-28
 category: diseno-grafico
 categoryName: "Diseño gráfico"

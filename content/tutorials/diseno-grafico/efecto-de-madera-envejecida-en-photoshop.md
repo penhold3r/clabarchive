@@ -1,6 +1,6 @@
 ---
 title: "Efecto de madera envejecida en Photoshop"
-author: unknown
+author: bydaface
 date: 2008-04-10
 category: diseno-grafico
 categoryName: "Diseño gráfico"

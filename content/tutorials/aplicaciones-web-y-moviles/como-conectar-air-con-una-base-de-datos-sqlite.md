@@ -1,6 +1,6 @@
 ---
 title: "Cómo conectar AIR con una base de datos SQLite"
-author: unknown
+author: Zandy
 date: 2007-11-14
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

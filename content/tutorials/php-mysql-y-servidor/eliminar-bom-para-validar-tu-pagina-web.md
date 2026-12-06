@@ -1,6 +1,6 @@
 ---
 title: "Eliminar BOM para validar tu pagina web"
-author: unknown
+author: Atomsk
 date: 2009-08-12
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

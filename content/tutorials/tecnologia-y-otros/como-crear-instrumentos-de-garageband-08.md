@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear instrumentos de GarageBand 08"
-author: unknown
+author: el_chejin
 date: 2010-09-09
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

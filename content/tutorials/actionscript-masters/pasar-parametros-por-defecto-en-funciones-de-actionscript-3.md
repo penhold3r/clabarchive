@@ -1,6 +1,6 @@
 ---
 title: "Pasar parámetros por defecto en funciones de Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-10-17
 category: actionscript-masters
 categoryName: "Actionscript Masters"

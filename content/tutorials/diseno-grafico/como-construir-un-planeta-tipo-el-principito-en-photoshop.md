@@ -1,6 +1,6 @@
 ---
 title: "Cómo construir un planeta tipo 'El Principito' en Photoshop"
-author: unknown
+author: El Oso Amoroso
 date: 2008-06-03
 category: diseno-grafico
 categoryName: "Diseño gráfico"

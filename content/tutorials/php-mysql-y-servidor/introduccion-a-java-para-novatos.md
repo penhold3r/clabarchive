@@ -1,6 +1,6 @@
 ---
 title: "Introducción a Java para novatos"
-author: unknown
+author: danyrik
 date: 2008-11-02
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

@@ -1,6 +1,6 @@
 ---
 title: "Cómo colorear imágenes en blanco y negro con Photoshop"
-author: unknown
+author: july
 date: 2007-05-17
 category: diseno-grafico
 categoryName: "Diseño gráfico"

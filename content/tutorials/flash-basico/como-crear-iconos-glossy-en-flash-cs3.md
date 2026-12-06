@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear Iconos Glossy en Flash CS3"
-author: unknown
+author: Carloz
 date: 2007-07-07
 category: flash-basico
 categoryName: "Flash Básico"

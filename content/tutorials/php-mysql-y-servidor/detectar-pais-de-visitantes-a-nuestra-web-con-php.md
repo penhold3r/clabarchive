@@ -1,6 +1,6 @@
 ---
 title: "Detectar país de visitantes a nuestra web con PHP"
-author: unknown
+author: XrV
 date: 2006-12-01
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

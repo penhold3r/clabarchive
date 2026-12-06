@@ -1,6 +1,6 @@
 ---
 title: "Creación de un CD-ROM Autoejecutable"
-author: unknown
+author: Wyrm
 date: 2009-08-15
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

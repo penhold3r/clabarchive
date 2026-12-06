@@ -1,6 +1,6 @@
 ---
 title: "Cómo hacer un efecto de reflejo en Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-09-25
 category: actionscript-masters
 categoryName: "Actionscript Masters"

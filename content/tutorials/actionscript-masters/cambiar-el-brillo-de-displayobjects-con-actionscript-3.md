@@ -1,6 +1,6 @@
 ---
 title: "Cambiar el brillo de DisplayObjects con ActionScript 3"
-author: unknown
+author: Carloz
 date: 2009-01-05
 category: actionscript-masters
 categoryName: "Actionscript Masters"

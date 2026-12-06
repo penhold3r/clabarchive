@@ -1,6 +1,6 @@
 ---
 title: "Cómo cambiar el navegador de publicación de Flex 3"
-author: unknown
+author: rolv
 date: 2008-06-23
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

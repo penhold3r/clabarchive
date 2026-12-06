@@ -1,6 +1,6 @@
 ---
 title: "Login en Flash con usuario y contraseña"
-author: unknown
+author: cruzexx
 date: 2006-02-23
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

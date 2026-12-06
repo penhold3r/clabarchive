@@ -1,6 +1,6 @@
 ---
 title: "Sistema de plantillas MVC en PHP"
-author: unknown
+author: Inyaka
 date: 2009-01-14
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

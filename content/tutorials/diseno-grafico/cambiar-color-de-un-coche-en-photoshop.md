@@ -1,6 +1,6 @@
 ---
 title: "Cambiar color de un coche en Photoshop"
-author: unknown
+author: DenMirS
 date: 2009-05-24
 category: diseno-grafico
 categoryName: "Diseño gráfico"

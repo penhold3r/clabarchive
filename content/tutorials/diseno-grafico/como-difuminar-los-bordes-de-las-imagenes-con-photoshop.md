@@ -1,6 +1,6 @@
 ---
 title: "Cómo difuminar los bordes de las Imágenes con Photoshop"
-author: unknown
+author: nykos
 date: 2009-04-09
 category: diseno-grafico
 categoryName: "Diseño gráfico"

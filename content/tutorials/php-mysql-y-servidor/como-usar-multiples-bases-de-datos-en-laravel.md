@@ -1,6 +1,6 @@
 ---
 title: "Cómo usar múltiples bases de datos en Laravel"
-author: unknown
+author: montogeek
 date: 2014-05-09
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

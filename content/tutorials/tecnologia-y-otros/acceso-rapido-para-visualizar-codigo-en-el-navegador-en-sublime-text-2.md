@@ -1,6 +1,6 @@
 ---
 title: "Acceso rápido para visualizar código en el navegador en Sublime Text 2"
-author: unknown
+author: pasley
 date: 2012-08-21
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

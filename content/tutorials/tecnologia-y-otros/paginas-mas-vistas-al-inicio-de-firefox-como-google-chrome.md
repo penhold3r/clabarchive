@@ -1,6 +1,6 @@
 ---
 title: "Paginas más vistas al inicio de Firefox como Google Chrome"
-author: unknown
+author: CarlosRuminott
 date: 2008-10-31
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

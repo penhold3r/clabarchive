@@ -1,6 +1,6 @@
 ---
 title: "Crear una máscara de texto transparente en Photoshop"
-author: unknown
+author: torrealbaruben
 date: 2011-03-16
 category: diseno-grafico
 categoryName: "Diseño gráfico"

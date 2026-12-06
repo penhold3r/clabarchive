@@ -1,6 +1,6 @@
 ---
 title: "Reproductor de audio con HTML5 y Javascript"
-author: unknown
+author: leojg
 date: 2012-03-01
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

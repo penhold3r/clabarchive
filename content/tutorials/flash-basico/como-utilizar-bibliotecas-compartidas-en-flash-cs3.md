@@ -1,6 +1,6 @@
 ---
 title: "Cómo utilizar bibliotecas compartidas en Flash CS3"
-author: unknown
+author: Zandy
 date: 2007-12-17
 category: flash-basico
 categoryName: "Flash Básico"

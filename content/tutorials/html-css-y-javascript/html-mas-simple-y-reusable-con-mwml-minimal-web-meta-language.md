@@ -1,6 +1,6 @@
 ---
 title: "HTML más simple y reusable con MWML: Minimal Web Meta Language"
-author: unknown
+author: jorgeliecer.osorio
 date: 2011-10-15
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

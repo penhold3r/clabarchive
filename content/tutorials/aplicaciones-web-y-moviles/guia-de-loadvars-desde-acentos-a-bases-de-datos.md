@@ -1,6 +1,6 @@
 ---
 title: "Guía de LoadVars, desde acentos a bases de datos"
-author: unknown
+author: Maikel
 date: 2006-05-29
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

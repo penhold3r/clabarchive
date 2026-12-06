@@ -1,6 +1,6 @@
 ---
 title: "Ilustraciones básicas de caricaturas con Adobe Illustrator"
-author: unknown
+author: arumadigital
 date: 2011-04-26
 category: diseno-grafico
 categoryName: "Diseño gráfico"

@@ -1,6 +1,6 @@
 ---
 title: "Dreamweaver genera script anti-EOLAS para Flash"
-author: unknown
+author: rocenn
 date: 2006-05-12
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

@@ -1,6 +1,6 @@
 ---
 title: "Crear un editor de texto en Flash con MDM Zinc"
-author: unknown
+author: One
 date: 2007-04-13
 category: flash-basico
 categoryName: "Flash Básico"

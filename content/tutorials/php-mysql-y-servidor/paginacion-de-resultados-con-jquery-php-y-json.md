@@ -1,6 +1,6 @@
 ---
 title: "Paginación de resultados con jQuery, PHP y JSON"
-author: unknown
+author: javierdwd
 date: 2012-04-30
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

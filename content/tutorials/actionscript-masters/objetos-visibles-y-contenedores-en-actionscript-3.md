@@ -1,6 +1,6 @@
 ---
 title: "Objetos visibles y contenedores en ActionScript 3"
-author: unknown
+author: AXM
 date: 2007-10-10
 category: actionscript-masters
 categoryName: "Actionscript Masters"

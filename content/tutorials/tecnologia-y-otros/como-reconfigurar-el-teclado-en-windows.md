@@ -1,6 +1,6 @@
 ---
 title: "Cómo reconfigurar el teclado en Windows"
-author: unknown
+author: ViktorLozano
 date: 2008-09-10
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

@@ -3,6 +3,7 @@ import * as fs from 'node:fs';
 import * as path from 'node:path';
 import iconv from 'iconv-lite';
 import TurndownService from 'turndown';
+import { extractAuthor, authorYaml } from './author.js';
 
 const BASE_URL = 'https://www.cristalab.com';
 const TUTORIALS_URL = `${BASE_URL}/tutoriales/`;
@@ -172,7 +173,7 @@ async function parseTutorial(url: string): Promise<{ meta: TutorialMeta; content
   const title = $('.entry-title').first().text().trim() || $('h1').first().text().trim();
   if (!title) return null;
 
-  const author = $('.post-author .autor').text().trim() || 'unknown';
+  const author = extractAuthor($) || 'unknown';
   const dateText = $('.post-date').text().trim();
   const dateMatch = dateText.match(/(\d+\s+de\s+\w+\s+de\s+\d{4})/i);
   const date = dateMatch ? parseSpanishDate(dateMatch[1]) : '';
@@ -243,7 +244,7 @@ function saveTutorial(meta: TutorialMeta, content: string): void {
   const frontmatter = [
     '---',
     `title: "${meta.title.replace(/"/g, '\\"')}"`,
-    `author: ${meta.author}`,
+    `author: ${authorYaml(meta.author)}`,
     `date: ${meta.date}`,
     `category: ${meta.categorySlug}`,
     `categoryName: "${meta.category}"`,

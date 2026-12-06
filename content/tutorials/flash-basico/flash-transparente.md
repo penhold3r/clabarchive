@@ -1,6 +1,6 @@
 ---
 title: "Flash Transparente"
-author: unknown
+author: killersites
 date: 2006-04-08
 category: flash-basico
 categoryName: "Flash Básico"

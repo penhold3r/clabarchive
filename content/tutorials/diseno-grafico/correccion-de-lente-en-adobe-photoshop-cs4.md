@@ -1,6 +1,6 @@
 ---
 title: "Corrección de Lente en Adobe Photoshop CS4"
-author: unknown
+author: torrealbaruben
 date: 2009-04-14
 category: diseno-grafico
 categoryName: "Diseño gráfico"

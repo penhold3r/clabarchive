@@ -1,6 +1,6 @@
 ---
 title: "Crear una base de datos en MySQL"
-author: unknown
+author: Wyrm
 date: 2009-08-10
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

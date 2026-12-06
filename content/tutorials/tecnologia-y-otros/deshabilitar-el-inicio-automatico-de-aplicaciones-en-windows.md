@@ -1,6 +1,6 @@
 ---
 title: "Deshabilitar el inicio automático de aplicaciones en Windows"
-author: unknown
+author: Carloz
 date: 2007-07-04
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

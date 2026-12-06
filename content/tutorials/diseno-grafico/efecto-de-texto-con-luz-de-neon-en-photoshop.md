@@ -1,6 +1,6 @@
 ---
 title: "Efecto de texto con luz de neón en Photoshop"
-author: unknown
+author: srm
 date: 2007-05-10
 category: diseno-grafico
 categoryName: "Diseño gráfico"

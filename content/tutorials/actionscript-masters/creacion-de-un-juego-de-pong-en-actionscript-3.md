@@ -1,6 +1,6 @@
 ---
 title: "Creación de un juego de Pong en Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-12-05
 category: actionscript-masters
 categoryName: "Actionscript Masters"

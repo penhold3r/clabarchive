@@ -1,6 +1,6 @@
 ---
 title: "Posicionamiento web en buscadores, cómo mejorarlo"
-author: unknown
+author: nykos
 date: 2009-03-09
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

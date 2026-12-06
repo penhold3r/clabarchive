@@ -1,6 +1,6 @@
 ---
 title: "Test de velocidad en Flash"
-author: unknown
+author: Zis
 date: 2008-03-11
 category: actionscript-masters
 categoryName: "Actionscript Masters"

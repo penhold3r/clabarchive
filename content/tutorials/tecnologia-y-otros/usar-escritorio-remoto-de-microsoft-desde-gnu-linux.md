@@ -1,6 +1,6 @@
 ---
 title: "Usar escritorio remoto de Microsoft desde GNU/Linux"
-author: unknown
+author: gersonm
 date: 2006-09-14
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

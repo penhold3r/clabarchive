@@ -1,6 +1,6 @@
 ---
 title: "Python en la web con Django (VI): web de administración"
-author: unknown
+author: ach4m0
 date: 2012-03-04
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

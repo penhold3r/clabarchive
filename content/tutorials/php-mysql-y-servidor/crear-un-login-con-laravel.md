@@ -1,6 +1,6 @@
 ---
 title: "Crear un login con Laravel"
-author: unknown
+author: gmlo_89
 date: 2014-01-20
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

@@ -1,6 +1,6 @@
 ---
 title: "Efecto de venas sobre la piel en Photoshop"
-author: unknown
+author: Chevy
 date: 2007-11-23
 category: diseno-grafico
 categoryName: "Diseño gráfico"

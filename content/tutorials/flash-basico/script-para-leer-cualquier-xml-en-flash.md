@@ -1,6 +1,6 @@
 ---
 title: "Script para leer cualquier XML en Flash"
-author: unknown
+author: gersonm
 date: 2006-09-11
 category: flash-basico
 categoryName: "Flash Básico"

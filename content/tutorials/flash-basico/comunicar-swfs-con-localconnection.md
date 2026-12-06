@@ -1,6 +1,6 @@
 ---
 title: "Comunicar SWFs con LocalConnection"
-author: unknown
+author: Wanaya
 date: 2006-02-06
 category: flash-basico
 categoryName: "Flash Básico"

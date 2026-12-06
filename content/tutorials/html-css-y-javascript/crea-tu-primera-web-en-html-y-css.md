@@ -1,6 +1,6 @@
 ---
 title: "Crea tu primera web en HTML y CSS"
-author: unknown
+author: Inyaka
 date: 2007-05-31
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

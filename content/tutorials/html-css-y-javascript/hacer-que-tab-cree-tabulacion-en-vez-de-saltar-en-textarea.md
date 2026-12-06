@@ -1,6 +1,6 @@
 ---
 title: "Hacer que Tab cree tabulación en vez de saltar en TextArea"
-author: unknown
+author: Maikel
 date: 2010-08-20
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

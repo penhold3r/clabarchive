@@ -1,6 +1,6 @@
 ---
 title: "Usar CSS en Flash"
-author: unknown
+author: nashCode
 date: 2006-08-25
 category: actionscript-masters
 categoryName: "Actionscript Masters"

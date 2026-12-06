@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear acciones para Photoshop"
-author: unknown
+author: onnasama
 date: 2007-10-22
 category: diseno-grafico
 categoryName: "Diseño gráfico"

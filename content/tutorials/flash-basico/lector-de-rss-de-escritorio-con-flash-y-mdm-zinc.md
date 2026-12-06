@@ -1,6 +1,6 @@
 ---
 title: "Lector de RSS de escritorio con Flash y MDM Zinc"
-author: unknown
+author: One
 date: 2007-05-29
 category: flash-basico
 categoryName: "Flash Básico"

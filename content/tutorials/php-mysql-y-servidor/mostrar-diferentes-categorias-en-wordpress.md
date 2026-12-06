@@ -1,6 +1,6 @@
 ---
 title: "Mostrar diferentes categorías en WordPress"
-author: unknown
+author: Zarzamora
 date: 2008-03-28
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

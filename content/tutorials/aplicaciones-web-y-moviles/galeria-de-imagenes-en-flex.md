@@ -1,6 +1,6 @@
 ---
 title: "Galería de imágenes en Flex"
-author: unknown
+author: Skatos
 date: 2007-08-28
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

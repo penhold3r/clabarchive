@@ -1,6 +1,6 @@
 ---
 title: "Manejo de una base de datos SQLite con AIR y Flex"
-author: unknown
+author: AXM
 date: 2008-01-24
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

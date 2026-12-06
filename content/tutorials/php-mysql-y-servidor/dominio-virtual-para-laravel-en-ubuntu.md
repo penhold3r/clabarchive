@@ -1,6 +1,6 @@
 ---
 title: "Dominio virtual para Laravel en Ubuntu"
-author: unknown
+author: gmlo_89
 date: 2014-01-14
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

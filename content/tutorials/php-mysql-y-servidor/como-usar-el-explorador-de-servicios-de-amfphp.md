@@ -1,6 +1,6 @@
 ---
 title: "Cómo usar el explorador de servicios de AMFPHP"
-author: unknown
+author: rubencho176
 date: 2007-01-19
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

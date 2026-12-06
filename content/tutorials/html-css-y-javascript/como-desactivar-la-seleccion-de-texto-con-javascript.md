@@ -1,6 +1,6 @@
 ---
 title: "Cómo desactivar la selección de texto con JavaScript"
-author: unknown
+author: Carloz
 date: 2007-09-19
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

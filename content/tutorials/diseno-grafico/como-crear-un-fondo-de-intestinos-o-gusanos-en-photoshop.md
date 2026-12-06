@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear un fondo de intestinos o gusanos en Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2008-11-04
 category: diseno-grafico
 categoryName: "Diseño gráfico"

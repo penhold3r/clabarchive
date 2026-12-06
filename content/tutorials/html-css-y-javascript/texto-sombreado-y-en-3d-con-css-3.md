@@ -1,6 +1,6 @@
 ---
 title: "Texto sombreado y en 3D con CSS 3"
-author: unknown
+author: viruscorp
 date: 2011-09-19
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

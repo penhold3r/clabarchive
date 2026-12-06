@@ -1,6 +1,6 @@
 ---
 title: "Detectar bloqueo de mayúsculas del teclado con Actionscript"
-author: unknown
+author: Carloz
 date: 2008-03-13
 category: actionscript-masters
 categoryName: "Actionscript Masters"

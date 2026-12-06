@@ -1,6 +1,6 @@
 ---
 title: "Contador de visitas en Flash"
-author: unknown
+author: rolv
 date: 2005-09-18
 category: actionscript-masters
 categoryName: "Actionscript Masters"

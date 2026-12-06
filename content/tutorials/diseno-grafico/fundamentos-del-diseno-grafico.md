@@ -1,6 +1,6 @@
 ---
 title: "Fundamentos del diseño grafico"
-author: unknown
+author: rsibaja
 date: 2005-10-04
 category: diseno-grafico
 categoryName: "Diseño gráfico"

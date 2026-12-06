@@ -1,6 +1,6 @@
 ---
 title: "Crear un fondo galáctico desde cero con Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2009-03-21
 category: diseno-grafico
 categoryName: "Diseño gráfico"

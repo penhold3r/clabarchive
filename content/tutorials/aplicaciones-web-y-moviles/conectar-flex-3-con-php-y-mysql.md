@@ -1,6 +1,6 @@
 ---
 title: "Conectar Flex 3 con PHP y MySQL"
-author: unknown
+author: ngranados
 date: 2009-04-16
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

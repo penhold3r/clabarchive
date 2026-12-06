@@ -1,6 +1,6 @@
 ---
 title: "Efecto de agua con la clase BitmapData  de Flash 8"
-author: unknown
+author: Teseo
 date: 2007-01-18
 category: flash-basico
 categoryName: "Flash Básico"

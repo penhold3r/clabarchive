@@ -1,6 +1,6 @@
 ---
 title: "Deformar una imagen en Photoshop"
-author: unknown
+author: Van Slanzar De Fanelia
 date: 2006-12-13
 category: diseno-grafico
 categoryName: "Diseño gráfico"

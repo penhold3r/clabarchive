@@ -1,6 +1,6 @@
 ---
 title: "Como usar AJAX en PHP sin JavaScript (XAJAX)"
-author: unknown
+author: jOina
 date: 2010-12-03
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

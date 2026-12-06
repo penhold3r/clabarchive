@@ -1,6 +1,6 @@
 ---
 title: "¿Cómo armar una Estrategia Digital?"
-author: unknown
+author: romitagle
 date: 2014-06-03
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

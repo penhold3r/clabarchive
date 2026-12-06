@@ -1,6 +1,6 @@
 ---
 title: "Efecto de papel roto sobre una imagen en Adobe Photoshop"
-author: unknown
+author: Van Slanzar De Fanelia
 date: 2007-04-04
 category: diseno-grafico
 categoryName: "Diseño gráfico"

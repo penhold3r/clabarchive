@@ -1,6 +1,6 @@
 ---
 title: "Cómo hacer un efecto de brillo en Flash"
-author: unknown
+author: johndoe20
 date: 2007-07-10
 category: flash-basico
 categoryName: "Flash Básico"

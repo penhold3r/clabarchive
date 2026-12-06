@@ -1,6 +1,6 @@
 ---
 title: "Crear plugins para jQuery"
-author: unknown
+author: Lunatic Lycanthrop
 date: 2008-09-09
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

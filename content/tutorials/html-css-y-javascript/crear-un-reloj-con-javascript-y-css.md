@@ -1,6 +1,6 @@
 ---
 title: "Crear un reloj con Javascript y CSS"
-author: unknown
+author: danijazzero
 date: 2012-12-04
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

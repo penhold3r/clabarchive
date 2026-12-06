@@ -1,6 +1,6 @@
 ---
 title: "Crear efecto de collage con Photoshop CS4"
-author: [Ray]
+author: "[Ray]"
 date: 2009-01-16
 category: diseno-grafico
 categoryName: "Diseño gráfico"

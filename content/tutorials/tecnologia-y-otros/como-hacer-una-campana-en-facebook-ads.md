@@ -1,6 +1,6 @@
 ---
 title: "Cómo hacer una campaña en Facebook Ads"
-author: unknown
+author: leidymarmalade
 date: 2014-05-23
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

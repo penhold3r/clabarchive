@@ -1,6 +1,6 @@
 ---
 title: "Tipografía circular para logotipos en Adobe Illustrator"
-author: unknown
+author: arumadigital
 date: 2011-05-12
 category: diseno-grafico
 categoryName: "Diseño gráfico"

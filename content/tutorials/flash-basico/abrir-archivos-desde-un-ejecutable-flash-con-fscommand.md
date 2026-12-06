@@ -1,6 +1,6 @@
 ---
 title: "Abrir archivos desde un ejecutable Flash con FSCommand"
-author: unknown
+author: pasley
 date: 2008-01-09
 category: flash-basico
 categoryName: "Flash Básico"

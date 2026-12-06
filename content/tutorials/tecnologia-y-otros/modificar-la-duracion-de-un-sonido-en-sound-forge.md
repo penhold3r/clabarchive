@@ -1,6 +1,6 @@
 ---
 title: "Modificar la duración de un sonido en Sound Forge"
-author: unknown
+author: CarlosRuminott
 date: 2009-03-16
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

@@ -1,6 +1,6 @@
 ---
 title: "Expresiones regulares en PHP"
-author: unknown
+author: zarkiel
 date: 2011-09-30
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

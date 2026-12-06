@@ -1,6 +1,6 @@
 ---
 title: "Mover personajes con teclado en AS3"
-author: unknown
+author: Agecaf
 date: 2013-10-13
 category: actionscript-masters
 categoryName: "Actionscript Masters"

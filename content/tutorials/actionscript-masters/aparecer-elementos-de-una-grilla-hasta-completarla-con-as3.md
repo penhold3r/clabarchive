@@ -1,6 +1,6 @@
 ---
 title: "Aparecer elementos de una grilla hasta completarla con AS3"
-author: unknown
+author: nazcaline
 date: 2009-02-23
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Tutorial de creación de tooltips en Flash"
-author: unknown
+author: TheOm3ga
 date: 2004-08-23
 category: flash-basico
 categoryName: "Flash Básico"

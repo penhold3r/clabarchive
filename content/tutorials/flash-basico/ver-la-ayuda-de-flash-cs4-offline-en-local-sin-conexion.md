@@ -1,6 +1,6 @@
 ---
 title: "Ver la ayuda de Flash CS4 offline, en local, sin conexión"
-author: unknown
+author: Atomsk
 date: 2009-05-02
 category: flash-basico
 categoryName: "Flash Básico"

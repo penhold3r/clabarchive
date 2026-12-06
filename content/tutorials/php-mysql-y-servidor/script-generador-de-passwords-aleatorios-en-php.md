@@ -1,6 +1,6 @@
 ---
 title: "Script Generador de Passwords aleatorios en PHP"
-author: unknown
+author: _CONEJO
 date: 2005-07-07
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

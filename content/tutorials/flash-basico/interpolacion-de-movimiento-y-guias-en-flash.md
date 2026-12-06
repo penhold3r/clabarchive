@@ -1,6 +1,6 @@
 ---
 title: "Interpolación de movimiento y guias en Flash"
-author: unknown
+author: Zarzamora
 date: 2005-09-16
 category: flash-basico
 categoryName: "Flash Básico"

@@ -1,6 +1,6 @@
 ---
 title: "Juego de  Arkanoid o BreakOut en Flash con sólo Actionscript 3"
-author: unknown
+author: Carloz
 date: 2008-03-25
 category: actionscript-masters
 categoryName: "Actionscript Masters"

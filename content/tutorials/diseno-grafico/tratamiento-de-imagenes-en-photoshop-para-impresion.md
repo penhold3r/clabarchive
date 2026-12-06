@@ -1,6 +1,6 @@
 ---
 title: "Tratamiento de imágenes en Photoshop para impresión"
-author: unknown
+author: _hermano_
 date: 2007-03-29
 category: diseno-grafico
 categoryName: "Diseño gráfico"

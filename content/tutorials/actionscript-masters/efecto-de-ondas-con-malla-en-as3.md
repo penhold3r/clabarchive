@@ -1,6 +1,6 @@
 ---
 title: "Efecto de ondas con malla en AS3"
-author: unknown
+author: Agecaf
 date: 2013-10-17
 category: actionscript-masters
 categoryName: "Actionscript Masters"

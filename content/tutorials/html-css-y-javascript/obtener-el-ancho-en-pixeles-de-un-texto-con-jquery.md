@@ -1,6 +1,6 @@
 ---
 title: "Obtener el ancho en píxeles de un texto con jQuery"
-author: unknown
+author: aapf_92
 date: 2012-09-12
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

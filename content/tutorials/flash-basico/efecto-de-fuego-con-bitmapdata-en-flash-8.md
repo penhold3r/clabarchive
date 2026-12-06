@@ -1,6 +1,6 @@
 ---
 title: "Efecto de fuego con BitmapData en Flash 8"
-author: unknown
+author: Teseo
 date: 2007-06-01
 category: flash-basico
 categoryName: "Flash Básico"

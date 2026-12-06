@@ -1,6 +1,6 @@
 ---
 title: "Crear un juego básico del tipo \"shooter\" en Flash"
-author: [Ray]
+author: "[Ray]"
 date: 2009-01-06
 category: flash-basico
 categoryName: "Flash Básico"

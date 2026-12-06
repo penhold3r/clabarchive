@@ -1,6 +1,6 @@
 ---
 title: "Cheat Sheets (o chuletas) para desarrollo web"
-author: unknown
+author: Pirata
 date: 2006-07-02
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

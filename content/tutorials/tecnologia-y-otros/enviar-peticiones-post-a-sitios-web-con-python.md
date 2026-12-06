@@ -1,6 +1,6 @@
 ---
 title: "Enviar peticiones POST a sitios Web con Python"
-author: unknown
+author: JaAViEr
 date: 2012-01-24
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

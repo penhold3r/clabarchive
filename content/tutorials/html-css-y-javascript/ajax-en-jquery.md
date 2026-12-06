@@ -1,6 +1,6 @@
 ---
 title: "AJAX en jQuery"
-author: unknown
+author: Lunatic Lycanthrop
 date: 2007-06-26
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

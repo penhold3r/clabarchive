@@ -1,6 +1,6 @@
 ---
 title: "Cómo hacer diseños punteados en Illustrator CS3"
-author: unknown
+author: el_chejin
 date: 2008-03-12
 category: diseno-grafico
 categoryName: "Diseño gráfico"

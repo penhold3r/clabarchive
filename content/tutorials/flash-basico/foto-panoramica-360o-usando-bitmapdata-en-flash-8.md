@@ -1,6 +1,6 @@
 ---
 title: "Foto Panoramica 360º usando bitmapData en Flash 8"
-author: unknown
+author: Teseo
 date: 2007-02-16
 category: flash-basico
 categoryName: "Flash Básico"

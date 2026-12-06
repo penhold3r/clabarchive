@@ -1,6 +1,6 @@
 ---
 title: "Crear fractales usando la Clase Point de Flash 8"
-author: unknown
+author: Teseo
 date: 2007-07-05
 category: flash-basico
 categoryName: "Flash Básico"

@@ -1,6 +1,6 @@
 ---
 title: "Crear iconos de Adobe CS4 con Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2009-02-07
 category: diseno-grafico
 categoryName: "Diseño gráfico"

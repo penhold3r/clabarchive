@@ -1,6 +1,6 @@
 ---
 title: "Buscar imágenes de un determinado color en Google"
-author: [Ray]
+author: "[Ray]"
 date: 2009-03-23
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

@@ -1,6 +1,6 @@
 ---
 title: "Efecto de relieve en imagenes con BitMapData de Flash 8"
-author: unknown
+author: Teseo
 date: 2007-01-14
 category: flash-basico
 categoryName: "Flash Básico"

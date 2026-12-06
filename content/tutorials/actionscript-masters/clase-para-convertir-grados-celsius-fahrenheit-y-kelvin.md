@@ -1,6 +1,6 @@
 ---
 title: "Clase para convertir grados Celsius, Fahrenheit y Kelvin"
-author: unknown
+author: Carloz
 date: 2007-09-01
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Como incluir videos de YouTube en tu SWF de Flash"
-author: unknown
+author: _CONEJO
 date: 2006-06-03
 category: flash-basico
 categoryName: "Flash Básico"

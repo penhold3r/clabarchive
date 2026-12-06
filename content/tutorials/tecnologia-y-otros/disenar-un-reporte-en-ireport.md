@@ -1,6 +1,6 @@
 ---
 title: "Diseñar un reporte en iReport"
-author: unknown
+author: edcolco
 date: 2011-11-05
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

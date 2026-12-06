@@ -1,6 +1,6 @@
 ---
 title: "Tutorial de FlashPaper 2 en Flash"
-author: unknown
+author: Blacked
 date: 2004-09-28
 category: flash-basico
 categoryName: "Flash Básico"

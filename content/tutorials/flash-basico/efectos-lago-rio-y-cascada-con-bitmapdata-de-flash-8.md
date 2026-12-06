@@ -1,6 +1,6 @@
 ---
 title: "Efectos lago, rio y cascada con BitmapData de Flash 8"
-author: unknown
+author: Teseo
 date: 2007-02-07
 category: flash-basico
 categoryName: "Flash Básico"

@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear tus propias paletas de color en Illustrator"
-author: unknown
+author: Naotan.n
 date: 2014-08-05
 category: diseno-grafico
 categoryName: "Diseño gráfico"

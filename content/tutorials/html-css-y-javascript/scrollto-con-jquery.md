@@ -1,6 +1,6 @@
 ---
 title: "ScrollTo con jQuery"
-author: unknown
+author: WalterC_87
 date: 2013-08-26
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

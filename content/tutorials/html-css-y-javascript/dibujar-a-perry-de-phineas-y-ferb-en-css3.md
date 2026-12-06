@@ -1,6 +1,6 @@
 ---
 title: "Dibujar a Perry de Phineas y Ferb en CSS3"
-author: unknown
+author: hayderespit
 date: 2013-05-29
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

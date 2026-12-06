@@ -1,6 +1,6 @@
 ---
 title: "Slider sencillo en jQuery"
-author: unknown
+author: vlycser
 date: 2012-11-10
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

@@ -1,6 +1,6 @@
 ---
 title: "Tutorial de envejecimiento de imagenes y fotos en Photoshop"
-author: unknown
+author: Rándich
 date: 2006-07-20
 category: diseno-grafico
 categoryName: "Diseño gráfico"

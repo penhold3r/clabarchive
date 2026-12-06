@@ -1,6 +1,6 @@
 ---
 title: "Simplificar código en Actionscript y Javascript"
-author: unknown
+author: rabi
 date: 2009-08-26
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

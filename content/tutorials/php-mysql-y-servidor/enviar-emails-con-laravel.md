@@ -1,6 +1,6 @@
 ---
 title: "Enviar emails con Laravel"
-author: unknown
+author: p0wn3d
 date: 2013-10-06
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

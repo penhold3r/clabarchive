@@ -1,6 +1,6 @@
 ---
 title: "Cómo subir archivos con Laravel"
-author: unknown
+author: juanvc123
 date: 2014-04-17
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

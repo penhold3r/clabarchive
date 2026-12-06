@@ -1,6 +1,6 @@
 ---
 title: "Mover imagen de fondo según el cursor con Javascript"
-author: unknown
+author: gamikun
 date: 2013-03-08
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

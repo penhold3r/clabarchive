@@ -1,6 +1,6 @@
 ---
 title: "Cómo ocultar la extensión de archivos PHP en el servidor"
-author: unknown
+author: jripper
 date: 2007-10-12
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

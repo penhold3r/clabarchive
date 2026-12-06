@@ -1,6 +1,6 @@
 ---
 title: "Precargas externas de archivos con Actionscript 3"
-author: unknown
+author: Wanaya
 date: 2007-01-02
 category: actionscript-masters
 categoryName: "Actionscript Masters"

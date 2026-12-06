@@ -1,6 +1,6 @@
 ---
 title: "Cómo proteger tu PC sin un Firewall"
-author: [Ray]
+author: "[Ray]"
 date: 2009-03-19
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

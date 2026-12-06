@@ -1,6 +1,6 @@
 ---
 title: "Obtener códigos y valores RGB en PHP"
-author: unknown
+author: zarkiel
 date: 2011-09-28
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

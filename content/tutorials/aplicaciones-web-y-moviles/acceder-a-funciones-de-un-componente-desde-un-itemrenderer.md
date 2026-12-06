@@ -1,6 +1,6 @@
 ---
 title: "Acceder a funciones de un componente desde un itemRenderer"
-author: unknown
+author: AXM
 date: 2009-04-07
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

@@ -1,6 +1,6 @@
 ---
 title: "Guía definitiva para novatos de Flash"
-author: unknown
+author: _CONEJO
 date: 2005-01-22
 category: flash-basico
 categoryName: "Flash Básico"

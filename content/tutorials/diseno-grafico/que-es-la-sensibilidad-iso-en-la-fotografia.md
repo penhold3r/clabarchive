@@ -1,6 +1,6 @@
 ---
 title: "Qué es la sensibilidad ISO en la fotografía"
-author: unknown
+author: muygrafico
 date: 2014-03-11
 category: diseno-grafico
 categoryName: "Diseño gráfico"

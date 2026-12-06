@@ -1,6 +1,6 @@
 ---
 title: "Manipular los cursores del mouse en Flash Player 10"
-author: unknown
+author: Carloz
 date: 2008-10-29
 category: actionscript-masters
 categoryName: "Actionscript Masters"

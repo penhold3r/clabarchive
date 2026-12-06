@@ -1,6 +1,6 @@
 ---
 title: "Manipulación múltiple de MovieClips en ActionScript 3"
-author: unknown
+author: AXM
 date: 2007-09-26
 category: actionscript-masters
 categoryName: "Actionscript Masters"

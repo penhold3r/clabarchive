@@ -1,6 +1,6 @@
 ---
 title: "Bloquear el acceso a carpetas en Windows XP"
-author: unknown
+author: Carloz
 date: 2007-07-25
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

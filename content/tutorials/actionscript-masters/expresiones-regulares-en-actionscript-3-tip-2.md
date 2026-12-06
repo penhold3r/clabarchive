@@ -1,6 +1,6 @@
 ---
 title: "Expresiones Regulares en ActionScript 3, tip 2"
-author: unknown
+author: shogoki
 date: 2006-11-14
 category: actionscript-masters
 categoryName: "Actionscript Masters"

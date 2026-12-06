@@ -1,6 +1,6 @@
 ---
 title: "Tutorial de ecuaciones de easing y transiciones de Flash"
-author: unknown
+author: buho29
 date: 2004-09-06
 category: actionscript-masters
 categoryName: "Actionscript Masters"

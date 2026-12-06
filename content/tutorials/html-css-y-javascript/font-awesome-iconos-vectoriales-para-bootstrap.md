@@ -1,6 +1,6 @@
 ---
 title: "Font Awesome, iconos vectoriales para Bootstrap"
-author: unknown
+author: smailyn
 date: 2013-10-11
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

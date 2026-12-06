@@ -1,6 +1,6 @@
 ---
 title: "El reemplazo a attachMovie en Actionscript 3"
-author: unknown
+author: _CONEJO
 date: 2006-09-09
 category: actionscript-masters
 categoryName: "Actionscript Masters"

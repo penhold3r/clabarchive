@@ -1,6 +1,6 @@
 ---
 title: "Como crear tu propio Gamepad de arcade (tipo MAME)"
-author: unknown
+author: _CONEJO
 date: 2005-03-02
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

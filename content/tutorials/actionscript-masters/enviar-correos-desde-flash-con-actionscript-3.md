@@ -1,6 +1,6 @@
 ---
 title: "Enviar correos desde Flash con ActionScript 3"
-author: unknown
+author: shogoki
 date: 2006-10-31
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Cambios rápidos de diseño con CSS"
-author: unknown
+author: Wanaya
 date: 2007-08-17
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

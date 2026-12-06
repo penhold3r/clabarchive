@@ -1,6 +1,6 @@
 ---
 title: "Página Web como fondo de escritorio en Windows XP"
-author: unknown
+author: Carloz
 date: 2007-11-21
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

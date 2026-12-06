@@ -1,6 +1,6 @@
 ---
 title: "Animación de movimiento constante y loop en 3D Studio Max"
-author: unknown
+author: CarlosRuminott
 date: 2008-09-16
 category: diseno-grafico
 categoryName: "Diseño gráfico"

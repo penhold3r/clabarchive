@@ -1,6 +1,6 @@
 ---
 title: "Python en la web con Django (II): creando nuestro proyecto"
-author: unknown
+author: ach4m0
 date: 2012-02-01
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

@@ -1,6 +1,6 @@
 ---
 title: "Las mejores técnicas de email marketing: ¿Cómo evitar llegar a spam?"
-author: unknown
+author: Eastmango_
 date: 2014-09-10
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

@@ -1,6 +1,6 @@
 ---
 title: "Efecto de texto con hielo en Photoshop"
-author: unknown
+author: srm
 date: 2007-04-27
 category: diseno-grafico
 categoryName: "Diseño gráfico"

@@ -1,6 +1,6 @@
 ---
 title: "Abrir y leer archivos de texto del disco duro con Adobe AIR"
-author: unknown
+author: Skatos
 date: 2008-03-14
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

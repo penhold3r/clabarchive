@@ -1,6 +1,6 @@
 ---
 title: "Cómo mejorar la indexación y el posicionamiento en Google"
-author: unknown
+author: marcosFernandez
 date: 2008-05-27
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

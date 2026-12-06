@@ -1,6 +1,6 @@
 ---
 title: "Expandir y contraer Flash con Jquery"
-author: unknown
+author: elwebcesar
 date: 2009-04-15
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

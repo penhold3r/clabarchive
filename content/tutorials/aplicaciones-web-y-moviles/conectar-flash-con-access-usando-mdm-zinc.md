@@ -1,6 +1,6 @@
 ---
 title: "Conectar Flash con Access usando MDM Zinc"
-author: unknown
+author: One
 date: 2007-04-26
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

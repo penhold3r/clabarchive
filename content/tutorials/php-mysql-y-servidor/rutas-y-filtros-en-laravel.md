@@ -1,6 +1,6 @@
 ---
 title: "Rutas y filtros en Laravel"
-author: unknown
+author: juanvc123
 date: 2014-04-23
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

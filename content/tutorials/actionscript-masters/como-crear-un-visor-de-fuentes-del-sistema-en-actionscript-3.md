@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear un Visor de Fuentes del sistema en Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-11-01
 category: actionscript-masters
 categoryName: "Actionscript Masters"

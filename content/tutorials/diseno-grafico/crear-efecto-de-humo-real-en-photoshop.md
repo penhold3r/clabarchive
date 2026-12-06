@@ -1,6 +1,6 @@
 ---
 title: "Crear efecto de humo real en Photoshop"
-author: unknown
+author: srm
 date: 2007-05-29
 category: diseno-grafico
 categoryName: "Diseño gráfico"

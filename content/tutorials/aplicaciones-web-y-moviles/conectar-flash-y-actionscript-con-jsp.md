@@ -1,6 +1,6 @@
 ---
 title: "Conectar Flash y Actionscript con JSP"
-author: unknown
+author: Moothras
 date: 2005-05-30
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

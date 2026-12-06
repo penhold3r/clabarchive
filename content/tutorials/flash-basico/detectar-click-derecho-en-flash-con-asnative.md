@@ -1,6 +1,6 @@
 ---
 title: "Detectar click derecho en Flash con ASnative"
-author: unknown
+author: feler
 date: 2006-11-12
 category: flash-basico
 categoryName: "Flash Básico"

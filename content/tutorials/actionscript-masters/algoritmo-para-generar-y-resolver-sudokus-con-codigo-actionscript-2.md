@@ -1,6 +1,6 @@
 ---
 title: "Algoritmo para generar y resolver sudokus con código Actionscript 2"
-author: unknown
+author: Teseo
 date: 2007-10-20
 category: actionscript-masters
 categoryName: "Actionscript Masters"

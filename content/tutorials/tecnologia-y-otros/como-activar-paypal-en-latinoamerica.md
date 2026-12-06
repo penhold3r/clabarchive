@@ -1,6 +1,6 @@
 ---
 title: "Cómo activar Paypal en Latinoamérica"
-author: unknown
+author: gieson
 date: 2012-04-19
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

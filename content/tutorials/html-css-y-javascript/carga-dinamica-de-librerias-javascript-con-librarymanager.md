@@ -1,6 +1,6 @@
 ---
 title: "Carga dinámica de librerías Javascript con LibraryManager"
-author: unknown
+author: "[Sheer]"
 date: 2008-12-25
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

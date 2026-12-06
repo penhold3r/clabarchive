@@ -1,6 +1,6 @@
 ---
 title: "Manejo de cadenas de texto o Strings en Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-10-21
 category: actionscript-masters
 categoryName: "Actionscript Masters"

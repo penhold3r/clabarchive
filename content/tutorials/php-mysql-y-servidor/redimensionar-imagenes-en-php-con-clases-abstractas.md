@@ -1,6 +1,6 @@
 ---
 title: "Redimensionar imágenes en PHP con clases abstractas"
-author: unknown
+author: Maikel
 date: 2010-10-08
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

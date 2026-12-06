@@ -1,6 +1,6 @@
 ---
 title: "Cómo diseñar un banner de afiliados con Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2008-12-23
 category: diseno-grafico
 categoryName: "Diseño gráfico"

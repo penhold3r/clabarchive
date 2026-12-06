@@ -1,6 +1,6 @@
 ---
 title: "Métodos para redireccionar URLs (HTML, PHP y Javascript)"
-author: unknown
+author: dave73
 date: 2007-04-26
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

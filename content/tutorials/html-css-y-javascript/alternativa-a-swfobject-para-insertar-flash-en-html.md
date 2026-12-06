@@ -1,6 +1,6 @@
 ---
 title: "Alternativa a swfobject para insertar Flash en HTML"
-author: unknown
+author: jripper
 date: 2007-10-17
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

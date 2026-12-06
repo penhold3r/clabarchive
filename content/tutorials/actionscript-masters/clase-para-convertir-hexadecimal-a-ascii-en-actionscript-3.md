@@ -1,6 +1,6 @@
 ---
 title: "Clase para convertir Hexadecimal a ASCII en Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-08-23
 category: actionscript-masters
 categoryName: "Actionscript Masters"

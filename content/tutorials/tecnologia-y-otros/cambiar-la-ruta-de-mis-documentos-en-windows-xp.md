@@ -1,6 +1,6 @@
 ---
 title: "Cambiar la ruta de Mis Documentos en Windows XP"
-author: unknown
+author: Carloz
 date: 2007-09-05
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

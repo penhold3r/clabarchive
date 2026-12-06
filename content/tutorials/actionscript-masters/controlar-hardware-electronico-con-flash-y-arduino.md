@@ -1,6 +1,6 @@
 ---
 title: "Controlar hardware electrónico con Flash y Arduino"
-author: unknown
+author: _CONEJO
 date: 2006-12-04
 category: actionscript-masters
 categoryName: "Actionscript Masters"

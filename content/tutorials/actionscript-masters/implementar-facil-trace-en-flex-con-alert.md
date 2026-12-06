@@ -1,6 +1,6 @@
 ---
 title: "Implementar fácil trace en Flex con Alert"
-author: unknown
+author: AXM
 date: 2008-01-30
 category: actionscript-masters
 categoryName: "Actionscript Masters"

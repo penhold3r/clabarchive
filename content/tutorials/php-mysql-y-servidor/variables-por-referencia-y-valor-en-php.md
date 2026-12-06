@@ -1,6 +1,6 @@
 ---
 title: "Variables por referencia y valor en PHP"
-author: unknown
+author: Maikel
 date: 2008-11-14
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

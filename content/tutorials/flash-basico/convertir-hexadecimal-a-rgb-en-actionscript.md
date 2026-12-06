@@ -1,6 +1,6 @@
 ---
 title: "Convertir hexadecimal a RGB en Actionscript"
-author: unknown
+author: Carloz
 date: 2007-09-17
 category: flash-basico
 categoryName: "Flash Básico"

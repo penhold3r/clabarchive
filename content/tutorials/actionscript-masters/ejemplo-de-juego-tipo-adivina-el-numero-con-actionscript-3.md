@@ -1,6 +1,6 @@
 ---
 title: "Ejemplo de juego tipo \"Adivina el Número\" con Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-12-25
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Rompecabezas y puzzles con imágenes en Actionscript"
-author: unknown
+author: Teseo
 date: 2007-02-23
 category: flash-basico
 categoryName: "Flash Básico"

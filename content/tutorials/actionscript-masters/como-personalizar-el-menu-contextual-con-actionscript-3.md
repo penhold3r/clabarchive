@@ -1,6 +1,6 @@
 ---
 title: "Cómo personalizar el menu contextual con Actionscript 3"
-author: unknown
+author: fredybg
 date: 2008-05-20
 category: actionscript-masters
 categoryName: "Actionscript Masters"

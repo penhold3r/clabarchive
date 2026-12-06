@@ -1,6 +1,6 @@
 ---
 title: "Botón con efecto RollOver y RollOut en ActionScript 3"
-author: unknown
+author: Sigmax
 date: 2011-09-24
 category: actionscript-masters
 categoryName: "Actionscript Masters"

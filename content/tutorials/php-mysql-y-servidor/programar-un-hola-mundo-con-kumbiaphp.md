@@ -1,6 +1,6 @@
 ---
 title: "Programar un \"Hola mundo\" con KumbiaPHP"
-author: unknown
+author: henrystivens
 date: 2013-11-04
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

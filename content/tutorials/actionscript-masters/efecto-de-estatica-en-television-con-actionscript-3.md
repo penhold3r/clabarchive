@@ -1,6 +1,6 @@
 ---
 title: "Efecto de estática en televisión con ActionScript 3"
-author: unknown
+author: Carloz
 date: 2008-04-27
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Automatizar tareas del servidor con Crontab"
-author: unknown
+author: Aoyama
 date: 2007-10-04
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

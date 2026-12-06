@@ -1,6 +1,6 @@
 ---
 title: "Ejemplo de cronómetro al estilo \"24\" en ActionScript 3"
-author: unknown
+author: AXM
 date: 2007-10-12
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear un montaje OOB en Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2009-04-25
 category: diseno-grafico
 categoryName: "Diseño gráfico"

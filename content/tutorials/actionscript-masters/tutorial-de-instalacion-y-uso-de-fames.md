@@ -1,6 +1,6 @@
 ---
 title: "Tutorial de instalación y uso de FAMES"
-author: unknown
+author: _CONEJO
 date: 2005-06-30
 category: actionscript-masters
 categoryName: "Actionscript Masters"

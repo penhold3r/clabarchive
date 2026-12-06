@@ -1,6 +1,6 @@
 ---
 title: "Tutorial de jQuery"
-author: unknown
+author: Lunatic Lycanthrop
 date: 2007-03-08
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

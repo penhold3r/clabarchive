@@ -1,6 +1,6 @@
 ---
 title: "Crear Ecualizador Grafico con ActionScript 3"
-author: unknown
+author: shogoki
 date: 2006-10-24
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Usa módulos del lado cliente con Browserify!"
-author: unknown
+author: Daniel13
 date: 2015-01-02
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

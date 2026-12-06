@@ -1,6 +1,6 @@
 ---
 title: "Movimiento de una bandera dinámicamente por ActionScript"
-author: unknown
+author: luisbas
 date: 2004-10-13
 category: flash-basico
 categoryName: "Flash Básico"

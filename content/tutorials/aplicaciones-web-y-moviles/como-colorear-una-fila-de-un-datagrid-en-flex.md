@@ -1,6 +1,6 @@
 ---
 title: "Cómo colorear una fila de un DataGrid en Flex"
-author: unknown
+author: Zandy
 date: 2007-10-12
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

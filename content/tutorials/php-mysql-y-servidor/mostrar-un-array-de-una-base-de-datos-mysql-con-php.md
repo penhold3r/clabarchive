@@ -1,6 +1,6 @@
 ---
 title: "Mostrar un Array de una base de datos MySQL con PHP"
-author: unknown
+author: Inyaka
 date: 2007-07-18
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

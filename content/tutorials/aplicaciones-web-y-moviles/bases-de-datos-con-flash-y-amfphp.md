@@ -1,6 +1,6 @@
 ---
 title: "Bases de Datos con Flash y AMFPHP"
-author: unknown
+author: Maikel
 date: 2005-09-11
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

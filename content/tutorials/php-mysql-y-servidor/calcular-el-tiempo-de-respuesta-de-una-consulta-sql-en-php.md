@@ -1,6 +1,6 @@
 ---
 title: "Calcular el tiempo de respuesta de una consulta SQL en PHP"
-author: unknown
+author: york3rs
 date: 2009-05-07
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

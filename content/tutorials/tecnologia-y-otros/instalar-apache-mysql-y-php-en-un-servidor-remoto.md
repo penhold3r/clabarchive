@@ -1,6 +1,6 @@
 ---
 title: "Instalar Apache, MySQL y PHP en un servidor remoto"
-author: unknown
+author: ChickenExecutor
 date: 2008-03-18
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

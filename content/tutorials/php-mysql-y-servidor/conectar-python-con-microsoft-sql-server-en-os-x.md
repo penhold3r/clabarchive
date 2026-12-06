@@ -1,6 +1,6 @@
 ---
 title: "Conectar Python con Microsoft SQL Server en OS X"
-author: unknown
+author: orlandohdz1
 date: 2013-06-20
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

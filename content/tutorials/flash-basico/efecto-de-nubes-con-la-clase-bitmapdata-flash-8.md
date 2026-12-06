@@ -1,6 +1,6 @@
 ---
 title: "Efecto de nubes con la clase BitmapData Flash 8"
-author: unknown
+author: Teseo
 date: 2007-01-16
 category: flash-basico
 categoryName: "Flash Básico"

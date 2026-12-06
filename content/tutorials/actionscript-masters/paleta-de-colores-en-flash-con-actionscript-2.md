@@ -1,6 +1,6 @@
 ---
 title: "Paleta de colores en Flash con Actionscript 2"
-author: unknown
+author: Wyrm
 date: 2009-09-01
 category: actionscript-masters
 categoryName: "Actionscript Masters"

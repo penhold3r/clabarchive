@@ -1,6 +1,6 @@
 ---
 title: "Crear sitios y aplicaciones web en JSP con Java"
-author: unknown
+author: danyrik
 date: 2009-06-19
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

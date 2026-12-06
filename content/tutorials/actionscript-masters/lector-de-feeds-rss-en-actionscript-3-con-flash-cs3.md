@@ -1,6 +1,6 @@
 ---
 title: "Lector de feeds RSS en Actionscript 3 con Flash CS3"
-author: unknown
+author: Carloz
 date: 2007-11-27
 category: actionscript-masters
 categoryName: "Actionscript Masters"

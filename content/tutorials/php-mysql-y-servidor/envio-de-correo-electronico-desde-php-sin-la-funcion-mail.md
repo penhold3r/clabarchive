@@ -1,6 +1,6 @@
 ---
 title: "Envió de correo electrónico desde PHP sin la función mail"
-author: unknown
+author: Aoyama
 date: 2005-05-05
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

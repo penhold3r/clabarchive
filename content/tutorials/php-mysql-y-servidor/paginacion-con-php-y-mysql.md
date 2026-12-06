@@ -1,6 +1,6 @@
 ---
 title: "Paginación con PHP y MySQL"
-author: unknown
+author: Maikel
 date: 2009-09-24
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

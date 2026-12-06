@@ -1,6 +1,6 @@
 ---
 title: "Creación de un downloader en ActionScript 3"
-author: unknown
+author: Carloz
 date: 2007-07-22
 category: actionscript-masters
 categoryName: "Actionscript Masters"

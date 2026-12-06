@@ -1,6 +1,6 @@
 ---
 title: "Cómo excluir tu IP de tus estadísticas de Google Analytics"
-author: [Ray]
+author: "[Ray]"
 date: 2009-07-09
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

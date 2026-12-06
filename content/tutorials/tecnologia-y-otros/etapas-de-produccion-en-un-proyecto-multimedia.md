@@ -1,6 +1,6 @@
 ---
 title: "Etapas de producción en un proyecto multimedia"
-author: unknown
+author: CarlosRuminott
 date: 2007-11-12
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

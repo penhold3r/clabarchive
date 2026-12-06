@@ -1,6 +1,6 @@
 ---
 title: "Cómo hacer nubes caricaturizadas en Illustrator CS3"
-author: unknown
+author: el_chejin
 date: 2008-02-11
 category: diseno-grafico
 categoryName: "Diseño gráfico"

@@ -1,6 +1,6 @@
 ---
 title: "Efecto de meteorito en Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2008-11-14
 category: diseno-grafico
 categoryName: "Diseño gráfico"

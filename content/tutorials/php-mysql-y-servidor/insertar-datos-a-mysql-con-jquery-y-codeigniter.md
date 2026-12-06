@@ -1,6 +1,6 @@
 ---
 title: "Insertar datos a MySQL con jQuery y CodeIgniter"
-author: unknown
+author: MajinBoo
 date: 2013-05-05
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

@@ -1,6 +1,6 @@
 ---
 title: "Alternativa en PHP a NodeJS con React PHP"
-author: unknown
+author: hersonHN
 date: 2012-05-19
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

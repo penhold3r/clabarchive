@@ -1,6 +1,6 @@
 ---
 title: "Cairngorm 3: Utilizar \"Task library\""
-author: unknown
+author: Creattive
 date: 2011-02-24
 category: actionscript-masters
 categoryName: "Actionscript Masters"

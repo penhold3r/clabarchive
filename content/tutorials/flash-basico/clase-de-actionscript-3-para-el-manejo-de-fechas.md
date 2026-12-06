@@ -1,6 +1,6 @@
 ---
 title: "Clase de actionscript 3 para el manejo de fechas"
-author: unknown
+author: Zandy
 date: 2009-10-08
 category: flash-basico
 categoryName: "Flash Básico"

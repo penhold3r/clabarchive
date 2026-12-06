@@ -1,6 +1,6 @@
 ---
 title: "Consulta SQL a más de dos tablas con JOIN"
-author: unknown
+author: Inyaka
 date: 2009-08-30
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

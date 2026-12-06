@@ -1,6 +1,6 @@
 ---
 title: "Mascara en Flash 8 con degradado (filtro desenfocar)"
-author: unknown
+author: equinoxz28
 date: 2006-07-19
 category: flash-basico
 categoryName: "Flash Básico"

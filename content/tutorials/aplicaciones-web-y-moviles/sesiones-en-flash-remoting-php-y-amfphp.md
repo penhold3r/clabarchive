@@ -1,6 +1,6 @@
 ---
 title: "Sesiones en Flash Remoting, PHP y AMFPHP"
-author: unknown
+author: MorphX
 date: 2005-12-23
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

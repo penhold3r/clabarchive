@@ -1,6 +1,6 @@
 ---
 title: "Mejorar el aspecto de una fotografía con The Gimp"
-author: unknown
+author: gersonm
 date: 2008-01-21
 category: diseno-grafico
 categoryName: "Diseño gráfico"

@@ -1,6 +1,6 @@
 ---
 title: "Qué es la apertura de diafragma en la fotografía"
-author: unknown
+author: muygrafico
 date: 2014-04-22
 category: diseno-grafico
 categoryName: "Diseño gráfico"

@@ -1,6 +1,6 @@
 ---
 title: "Efecto cromado metalizado sobre objetos en Photoshop"
-author: unknown
+author: rsibaja
 date: 2005-02-10
 category: diseno-grafico
 categoryName: "Diseño gráfico"

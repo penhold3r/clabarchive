@@ -1,6 +1,6 @@
 ---
 title: "Cómo leer archivos MP3 y FLV con Flash y MDM Zinc"
-author: unknown
+author: CarlosRuminott
 date: 2007-12-03
 category: flash-basico
 categoryName: "Flash Básico"

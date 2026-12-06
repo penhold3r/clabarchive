@@ -1,6 +1,6 @@
 ---
 title: "Movimientos de personajes en Juegos RPG tipo Zelda"
-author: unknown
+author: AXM
 date: 2007-11-06
 category: actionscript-masters
 categoryName: "Actionscript Masters"

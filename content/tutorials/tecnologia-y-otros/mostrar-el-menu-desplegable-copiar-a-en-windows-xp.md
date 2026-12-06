@@ -1,6 +1,6 @@
 ---
 title: "Mostrar el menú desplegable \"Copiar a\" en Windows XP"
-author: unknown
+author: Carloz
 date: 2008-02-15
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

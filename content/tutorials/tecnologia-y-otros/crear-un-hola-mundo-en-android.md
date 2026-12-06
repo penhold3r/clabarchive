@@ -1,6 +1,6 @@
 ---
 title: "Crear un Hola Mundo en Android"
-author: unknown
+author: One
 date: 2009-08-03
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

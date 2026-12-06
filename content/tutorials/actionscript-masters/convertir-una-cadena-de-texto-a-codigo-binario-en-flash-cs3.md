@@ -1,6 +1,6 @@
 ---
 title: "Convertir una cadena de texto a código binario en Flash CS3"
-author: unknown
+author: Carloz
 date: 2007-08-21
 category: actionscript-masters
 categoryName: "Actionscript Masters"

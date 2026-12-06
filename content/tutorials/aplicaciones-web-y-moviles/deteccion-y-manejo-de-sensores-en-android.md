@@ -1,6 +1,6 @@
 ---
 title: "Detección y manejo de sensores en Android"
-author: unknown
+author: kerpie
 date: 2012-04-29
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

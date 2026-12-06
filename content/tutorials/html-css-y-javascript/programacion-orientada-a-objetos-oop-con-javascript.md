@@ -1,6 +1,6 @@
 ---
 title: "Programación orientada a objetos (OOP) con Javascript"
-author: unknown
+author: Lunatic Lycanthrop
 date: 2007-10-09
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

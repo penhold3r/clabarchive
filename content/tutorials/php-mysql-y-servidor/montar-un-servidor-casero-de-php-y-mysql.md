@@ -1,6 +1,6 @@
 ---
 title: "Montar un servidor casero de PHP y MySQL"
-author: unknown
+author: davp
 date: 2011-03-31
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

@@ -1,6 +1,6 @@
 ---
 title: "Migrar tablas entre base de datos MySQL con PHP"
-author: unknown
+author: Maikel
 date: 2012-01-14
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

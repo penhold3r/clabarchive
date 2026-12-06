@@ -1,6 +1,6 @@
 ---
 title: "Como usar y acceder a constantes en clases de PHP"
-author: unknown
+author: Maikel
 date: 2007-03-04
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

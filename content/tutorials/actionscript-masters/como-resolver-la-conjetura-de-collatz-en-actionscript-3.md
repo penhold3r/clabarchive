@@ -1,6 +1,6 @@
 ---
 title: "Cómo resolver la Conjetura de Collatz en Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-10-11
 category: actionscript-masters
 categoryName: "Actionscript Masters"

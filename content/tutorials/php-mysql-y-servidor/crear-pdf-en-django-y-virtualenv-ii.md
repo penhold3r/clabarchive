@@ -1,6 +1,6 @@
 ---
 title: "Crear PDF en Django y Virtualenv (II)"
-author: unknown
+author: minrockx
 date: 2013-06-08
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

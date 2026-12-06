@@ -1,6 +1,6 @@
 ---
 title: "Crear datos con Faker, una librería PHP en Laravel"
-author: unknown
+author: juanvc123
 date: 2014-05-31
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

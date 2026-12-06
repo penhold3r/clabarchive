@@ -1,6 +1,6 @@
 ---
 title: "Conectar Flex, PHP, MySQL y WebORB para novatos"
-author: unknown
+author: MorphX
 date: 2007-10-05
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

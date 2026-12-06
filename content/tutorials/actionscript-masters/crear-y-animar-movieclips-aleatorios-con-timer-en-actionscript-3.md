@@ -1,6 +1,6 @@
 ---
 title: "Crear y animar MovieClips aleatorios con Timer en Actionscript 3"
-author: unknown
+author: Francisco Javier Arce
 date: 2011-02-19
 category: actionscript-masters
 categoryName: "Actionscript Masters"

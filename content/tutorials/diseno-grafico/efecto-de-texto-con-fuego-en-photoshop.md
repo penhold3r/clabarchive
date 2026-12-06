@@ -1,6 +1,6 @@
 ---
 title: "Efecto de texto con fuego en Photoshop"
-author: unknown
+author: srm
 date: 2007-04-30
 category: diseno-grafico
 categoryName: "Diseño gráfico"

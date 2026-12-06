@@ -1,6 +1,6 @@
 ---
 title: "Posicionamiento de Flash en Google"
-author: unknown
+author: _CONEJO
 date: 2005-12-30
 category: actionscript-masters
 categoryName: "Actionscript Masters"

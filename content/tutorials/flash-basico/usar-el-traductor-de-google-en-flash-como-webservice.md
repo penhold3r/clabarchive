@@ -1,6 +1,6 @@
 ---
 title: "Usar el traductor de Google en Flash como Webservice"
-author: unknown
+author: gersonm
 date: 2006-10-27
 category: flash-basico
 categoryName: "Flash Básico"

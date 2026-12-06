@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear un switch con CSS3"
-author: unknown
+author: smailyn
 date: 2014-06-01
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

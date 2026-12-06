@@ -1,6 +1,6 @@
 ---
 title: "Instalacion de vmWare y Flash en Linux"
-author: unknown
+author: gersonm
 date: 2005-09-07
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

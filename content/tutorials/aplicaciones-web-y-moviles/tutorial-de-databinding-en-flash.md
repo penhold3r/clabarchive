@@ -1,6 +1,6 @@
 ---
 title: "Tutorial de Databinding en Flash"
-author: unknown
+author: rubencho176
 date: 2005-07-07
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

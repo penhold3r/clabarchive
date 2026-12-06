@@ -1,6 +1,6 @@
 ---
 title: "Como hacer un Social Bar vertical con CSS3"
-author: unknown
+author: nice00xt
 date: 2012-10-05
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

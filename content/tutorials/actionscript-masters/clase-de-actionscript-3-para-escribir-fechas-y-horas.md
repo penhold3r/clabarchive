@@ -1,6 +1,6 @@
 ---
 title: "Clase de Actionscript 3 para escribir fechas y horas"
-author: unknown
+author: isidoro
 date: 2009-12-07
 category: actionscript-masters
 categoryName: "Actionscript Masters"

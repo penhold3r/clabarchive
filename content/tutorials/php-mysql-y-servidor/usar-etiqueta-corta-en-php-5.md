@@ -1,6 +1,6 @@
 ---
 title: "Usar etiqueta corta <?  en php 5"
-author: unknown
+author: Maikel
 date: 2006-08-18
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

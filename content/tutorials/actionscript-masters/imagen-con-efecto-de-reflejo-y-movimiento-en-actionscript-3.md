@@ -1,6 +1,6 @@
 ---
 title: "Imagen con efecto de reflejo y movimiento en Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-10-08
 category: actionscript-masters
 categoryName: "Actionscript Masters"

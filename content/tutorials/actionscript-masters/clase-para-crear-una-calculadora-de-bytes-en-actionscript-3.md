@@ -1,6 +1,6 @@
 ---
 title: "Clase para crear una Calculadora de Bytes en ActionScript 3"
-author: unknown
+author: Carloz
 date: 2007-08-24
 category: actionscript-masters
 categoryName: "Actionscript Masters"

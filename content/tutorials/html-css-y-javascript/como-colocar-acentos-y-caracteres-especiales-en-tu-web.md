@@ -1,6 +1,6 @@
 ---
 title: "Cómo colocar acentos y caracteres especiales en tu web"
-author: unknown
+author: Inyaka
 date: 2008-09-02
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

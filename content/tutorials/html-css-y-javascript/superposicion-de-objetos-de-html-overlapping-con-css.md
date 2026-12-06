@@ -1,6 +1,6 @@
 ---
 title: "Superposición de objetos de HTML (overlapping) con CSS"
-author: unknown
+author: Lunatic Lycanthrop
 date: 2006-08-03
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

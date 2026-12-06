@@ -1,6 +1,6 @@
 ---
 title: "Cómo utilizar return en include o require de PHP"
-author: unknown
+author: Maikel
 date: 2009-05-20
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

@@ -1,6 +1,6 @@
 ---
 title: "Cómo usar include y require en PHP"
-author: unknown
+author: Lunatic Lycanthrop
 date: 2006-12-04
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

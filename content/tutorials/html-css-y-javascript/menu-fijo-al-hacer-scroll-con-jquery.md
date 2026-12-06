@@ -1,6 +1,6 @@
 ---
 title: "Menú fijo al hacer scroll con jQuery"
-author: unknown
+author: gamikun
 date: 2013-03-08
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

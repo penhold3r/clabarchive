@@ -1,6 +1,6 @@
 ---
 title: "Descargar e instalar Visual Basic 2008 gratis"
-author: unknown
+author: Wyrm
 date: 2009-07-31
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

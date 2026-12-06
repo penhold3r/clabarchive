@@ -1,6 +1,6 @@
 ---
 title: "Crear calendario personalizado en Flash"
-author: unknown
+author: _CONEJO
 date: 2004-09-09
 category: actionscript-masters
 categoryName: "Actionscript Masters"

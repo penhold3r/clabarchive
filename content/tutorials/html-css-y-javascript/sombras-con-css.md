@@ -1,6 +1,6 @@
 ---
 title: "Sombras con CSS"
-author: unknown
+author: dave73
 date: 2006-04-26
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

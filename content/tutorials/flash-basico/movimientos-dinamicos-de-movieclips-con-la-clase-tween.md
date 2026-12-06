@@ -1,6 +1,6 @@
 ---
 title: "Movimientos dinámicos de MovieClips con la Clase Tween"
-author: unknown
+author: mussra
 date: 2007-07-02
 category: flash-basico
 categoryName: "Flash Básico"

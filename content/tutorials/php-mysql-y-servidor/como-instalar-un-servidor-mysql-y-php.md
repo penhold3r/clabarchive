@@ -1,6 +1,6 @@
 ---
 title: "Cómo instalar un servidor MySQL y PHP"
-author: unknown
+author: Wyrm
 date: 2009-07-27
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

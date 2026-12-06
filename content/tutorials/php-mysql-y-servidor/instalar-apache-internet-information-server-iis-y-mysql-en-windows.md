@@ -1,6 +1,6 @@
 ---
 title: "Instalar Apache, Internet Information Server (IIS) y MySQL en Windows"
-author: unknown
+author: rolv
 date: 2005-10-15
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

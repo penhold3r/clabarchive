@@ -1,6 +1,6 @@
 ---
 title: "Python en la web con Django: instalaciones básicas"
-author: unknown
+author: ach4m0
 date: 2012-01-29
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

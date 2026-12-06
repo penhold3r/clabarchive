@@ -1,6 +1,6 @@
 ---
 title: "Tutorial de emoticones en campos de texto de Flash"
-author: unknown
+author: _CONEJO
 date: 2004-08-30
 category: actionscript-masters
 categoryName: "Actionscript Masters"

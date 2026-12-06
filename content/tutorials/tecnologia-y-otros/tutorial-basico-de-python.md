@@ -1,6 +1,6 @@
 ---
 title: "Tutorial básico de Python"
-author: unknown
+author: dave73
 date: 2010-08-20
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

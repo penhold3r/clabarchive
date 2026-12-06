@@ -1,6 +1,6 @@
 ---
 title: "Alternativa a \"margin-top\" en CSS"
-author: unknown
+author: nasho
 date: 2012-10-19
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

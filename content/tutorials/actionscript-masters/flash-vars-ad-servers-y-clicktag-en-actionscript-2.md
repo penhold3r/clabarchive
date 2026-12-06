@@ -1,6 +1,6 @@
 ---
 title: "Flash vars, ad servers y clicktag en Actionscript 2"
-author: unknown
+author: emmanuelulloa
 date: 2010-04-25
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Configurar tu web para usar UTF-8"
-author: unknown
+author: gersonm
 date: 2007-07-16
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

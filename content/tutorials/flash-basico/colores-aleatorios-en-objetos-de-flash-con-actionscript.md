@@ -1,6 +1,6 @@
 ---
 title: "Colores aleatorios en objetos de Flash con Actionscript"
-author: unknown
+author: feler
 date: 2006-12-03
 category: flash-basico
 categoryName: "Flash Básico"

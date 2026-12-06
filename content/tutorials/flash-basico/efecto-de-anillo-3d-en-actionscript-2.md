@@ -1,6 +1,6 @@
 ---
 title: "Efecto de anillo 3D en Actionscript 2"
-author: unknown
+author: feler
 date: 2006-12-03
 category: flash-basico
 categoryName: "Flash Básico"

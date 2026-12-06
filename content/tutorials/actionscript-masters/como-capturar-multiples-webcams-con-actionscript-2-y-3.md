@@ -1,6 +1,6 @@
 ---
 title: "Cómo capturar múltiples webcams con Actionscript 2 y 3"
-author: unknown
+author: gersonm
 date: 2008-09-18
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Tutorial básico de XHTML"
-author: unknown
+author: Aoyama
 date: 2005-12-16
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

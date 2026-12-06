@@ -1,6 +1,6 @@
 ---
 title: "Introducción a Sass y Compass"
-author: unknown
+author: smailyn
 date: 2013-10-06
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

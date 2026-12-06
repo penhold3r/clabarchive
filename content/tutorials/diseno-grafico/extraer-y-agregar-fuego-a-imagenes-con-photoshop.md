@@ -1,6 +1,6 @@
 ---
 title: "Extraer y agregar fuego a imágenes con Photoshop"
-author: unknown
+author: pandurito
 date: 2011-02-22
 category: diseno-grafico
 categoryName: "Diseño gráfico"

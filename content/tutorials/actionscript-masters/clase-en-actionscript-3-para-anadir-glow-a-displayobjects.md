@@ -1,6 +1,6 @@
 ---
 title: "Clase en Actionscript 3 para añadir Glow a DisplayObjects"
-author: unknown
+author: Carloz
 date: 2007-10-21
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Perspectiva de punto de fuga: Vanishing Point en Photoshop"
-author: unknown
+author: torrealbaruben
 date: 2008-08-21
 category: diseno-grafico
 categoryName: "Diseño gráfico"

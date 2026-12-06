@@ -1,6 +1,6 @@
 ---
 title: "Uso de vectores para manipular textos en Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2009-04-13
 category: diseno-grafico
 categoryName: "Diseño gráfico"

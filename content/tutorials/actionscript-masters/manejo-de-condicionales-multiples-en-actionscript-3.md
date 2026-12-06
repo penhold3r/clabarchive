@@ -1,6 +1,6 @@
 ---
 title: "Manejo de condicionales múltiples en Actionscript 3"
-author: unknown
+author: Carloz
 date: 2008-01-05
 category: actionscript-masters
 categoryName: "Actionscript Masters"

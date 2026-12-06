@@ -1,6 +1,6 @@
 ---
 title: "Crear e implementar el patrón de diseño Singleton en PHP"
-author: unknown
+author: Maikel
 date: 2008-11-08
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

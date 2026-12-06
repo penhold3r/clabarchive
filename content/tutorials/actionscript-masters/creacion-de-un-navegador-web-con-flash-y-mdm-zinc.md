@@ -1,6 +1,6 @@
 ---
 title: "Creación de un Navegador Web con Flash y Mdm Zinc"
-author: unknown
+author: One
 date: 2007-11-06
 category: actionscript-masters
 categoryName: "Actionscript Masters"

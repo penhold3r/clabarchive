@@ -1,6 +1,6 @@
 ---
 title: "Bower, un administrador de paquetes para la web"
-author: unknown
+author: smailyn
 date: 2014-02-01
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

@@ -1,6 +1,6 @@
 ---
 title: "La web, hipertexto y literatura"
-author: unknown
+author: 5h1v4
 date: 2004-05-02
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

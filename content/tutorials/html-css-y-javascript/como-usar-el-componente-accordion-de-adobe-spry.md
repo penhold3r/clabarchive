@@ -1,6 +1,6 @@
 ---
 title: "Cómo usar el componente Accordion de Adobe Spry"
-author: [Ray]
+author: "[Ray]"
 date: 2009-02-24
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

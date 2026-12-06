@@ -1,6 +1,6 @@
 ---
 title: "Contenedores escalables en Actionscript 2"
-author: unknown
+author: f_vargas
 date: 2009-10-29
 category: actionscript-masters
 categoryName: "Actionscript Masters"

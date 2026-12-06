@@ -1,6 +1,6 @@
 ---
 title: "Cómo ver igual tu página en todos los navegadores con CSS"
-author: unknown
+author: El Oso Amoroso
 date: 2008-06-11
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

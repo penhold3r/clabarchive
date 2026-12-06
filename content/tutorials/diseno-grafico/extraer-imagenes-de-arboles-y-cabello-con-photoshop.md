@@ -1,6 +1,6 @@
 ---
 title: "Extraer imágenes de arboles y cabello con Photoshop"
-author: unknown
+author: pandurito
 date: 2011-02-17
 category: diseno-grafico
 categoryName: "Diseño gráfico"

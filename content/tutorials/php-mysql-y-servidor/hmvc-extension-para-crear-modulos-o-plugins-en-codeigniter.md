@@ -1,6 +1,6 @@
 ---
 title: "HMVC: Extensión para crear módulos o plugins en Codeigniter"
-author: unknown
+author: Inyaka
 date: 2009-05-03
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

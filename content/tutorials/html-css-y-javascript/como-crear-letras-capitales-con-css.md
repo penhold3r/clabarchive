@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear letras capitales con CSS"
-author: unknown
+author: Carloz
 date: 2008-08-20
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

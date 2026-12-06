@@ -1,6 +1,6 @@
 ---
 title: "Efectos de texto y bordeados en Actionscript"
-author: unknown
+author: Teseo
 date: 2007-07-05
 category: flash-basico
 categoryName: "Flash Básico"

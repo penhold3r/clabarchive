@@ -1,6 +1,6 @@
 ---
 title: "Dibujo y animación de dispositivos con CSS3 y jQuery"
-author: unknown
+author: nice00xt
 date: 2014-02-08
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

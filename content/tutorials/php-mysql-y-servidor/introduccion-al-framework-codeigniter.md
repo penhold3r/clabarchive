@@ -1,6 +1,6 @@
 ---
 title: "Introducción al framework CodeIgniter"
-author: unknown
+author: Inyaka
 date: 2008-12-09
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

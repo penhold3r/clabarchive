@@ -1,6 +1,6 @@
 ---
 title: "Aspen, un framework para Python"
-author: unknown
+author: eliasRuizHz
 date: 2013-12-24
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

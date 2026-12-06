@@ -1,6 +1,6 @@
 ---
 title: "Diferencias al trabajar con PHP en Linux y Windows"
-author: unknown
+author: Maikel
 date: 2006-12-18
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

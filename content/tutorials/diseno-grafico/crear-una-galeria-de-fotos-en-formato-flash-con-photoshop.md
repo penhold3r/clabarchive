@@ -1,6 +1,6 @@
 ---
 title: "Crear una galería de fotos en formato Flash con Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2009-01-21
 category: diseno-grafico
 categoryName: "Diseño gráfico"

@@ -1,6 +1,6 @@
 ---
 title: "Cambiar nombres al subir archivos con Actionscript 3"
-author: unknown
+author: MorphX
 date: 2008-01-09
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Cómo crear un efecto de fondo de fuego con Photoshop"
-author: [Ray]
+author: "[Ray]"
 date: 2009-01-26
 category: diseno-grafico
 categoryName: "Diseño gráfico"

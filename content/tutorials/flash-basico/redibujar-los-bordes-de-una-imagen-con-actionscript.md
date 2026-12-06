@@ -1,6 +1,6 @@
 ---
 title: "Redibujar los bordes de una imagen con ActionScript"
-author: unknown
+author: Teseo
 date: 2007-06-13
 category: flash-basico
 categoryName: "Flash Básico"

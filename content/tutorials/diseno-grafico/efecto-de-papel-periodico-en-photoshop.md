@@ -1,6 +1,6 @@
 ---
 title: "Efecto de papel periódico en Photoshop"
-author: unknown
+author: Carloz
 date: 2007-07-25
 category: diseno-grafico
 categoryName: "Diseño gráfico"

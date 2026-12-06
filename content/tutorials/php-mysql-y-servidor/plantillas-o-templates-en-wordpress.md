@@ -1,6 +1,6 @@
 ---
 title: "Plantillas o templates en WordPress"
-author: unknown
+author: Zarzamora
 date: 2008-03-21
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

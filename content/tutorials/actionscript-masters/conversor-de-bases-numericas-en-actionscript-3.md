@@ -1,6 +1,6 @@
 ---
 title: "Conversor de Bases Numéricas en ActionScript 3"
-author: unknown
+author: Carloz
 date: 2007-07-04
 category: actionscript-masters
 categoryName: "Actionscript Masters"

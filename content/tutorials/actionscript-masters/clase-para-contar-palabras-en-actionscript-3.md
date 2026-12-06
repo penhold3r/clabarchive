@@ -1,6 +1,6 @@
 ---
 title: "Clase para Contar Palabras en Actionscript 3"
-author: unknown
+author: Carloz
 date: 2007-10-03
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Funciones en Javascript: variables, objetos y anónimas"
-author: unknown
+author: WalterC_87
 date: 2013-07-15
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

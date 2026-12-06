@@ -1,6 +1,6 @@
 ---
 title: "Dibujar un teléfono en Adobe Illustrator"
-author: unknown
+author: arumadigital
 date: 2011-03-25
 category: diseno-grafico
 categoryName: "Diseño gráfico"

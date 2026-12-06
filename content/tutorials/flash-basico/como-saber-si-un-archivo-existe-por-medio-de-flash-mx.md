@@ -1,6 +1,6 @@
 ---
 title: "Cómo saber si un archivo existe por medio de Flash MX"
-author: unknown
+author: gersonm
 date: 2004-05-15
 category: flash-basico
 categoryName: "Flash Básico"

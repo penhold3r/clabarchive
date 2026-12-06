@@ -1,6 +1,6 @@
 ---
 title: "Aplicaciones para Android en Python"
-author: unknown
+author: JaAViEr
 date: 2012-01-25
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

@@ -1,6 +1,6 @@
 ---
 title: "Aplicación básica con NodeJS, Express, Jade y Stylus"
-author: unknown
+author: zarkiel
 date: 2011-10-20
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

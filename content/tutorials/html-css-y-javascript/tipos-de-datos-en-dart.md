@@ -1,6 +1,6 @@
 ---
 title: "Tipos de datos en Dart"
-author: unknown
+author: juanda95
 date: 2014-04-07
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

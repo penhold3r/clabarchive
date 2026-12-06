@@ -1,6 +1,6 @@
 ---
 title: "Instalar Eclipse y Tomcat para desarrollo con Java"
-author: unknown
+author: danyrik
 date: 2008-11-21
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

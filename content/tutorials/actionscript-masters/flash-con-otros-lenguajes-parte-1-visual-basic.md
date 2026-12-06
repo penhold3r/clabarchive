@@ -1,6 +1,6 @@
 ---
 title: "Flash con otros lenguajes - Parte 1, Visual Basic"
-author: unknown
+author: gersonm
 date: 2004-05-15
 category: actionscript-masters
 categoryName: "Actionscript Masters"

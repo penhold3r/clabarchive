@@ -1,6 +1,6 @@
 ---
 title: "Desactivar reproducción automática (AutoRun) en Windows XP"
-author: unknown
+author: El Oso Amoroso
 date: 2008-05-22
 category: tecnologia-y-otros
 categoryName: "Tecnologia y otros"

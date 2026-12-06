@@ -1,6 +1,6 @@
 ---
 title: "Boletín de noticias por correo con Flash, PHP y MySQL"
-author: unknown
+author: _CONEJO
 date: 2004-09-27
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

@@ -1,6 +1,6 @@
 ---
 title: "Crear íconos estilo iPhone en Flash CS3"
-author: unknown
+author: Carloz
 date: 2007-09-17
 category: flash-basico
 categoryName: "Flash Básico"

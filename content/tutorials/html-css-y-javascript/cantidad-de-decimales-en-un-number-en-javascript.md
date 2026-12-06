@@ -1,6 +1,6 @@
 ---
 title: "Cantidad de decimales en un Number en Javascript"
-author: unknown
+author: Maikel
 date: 2010-10-03
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

@@ -1,6 +1,6 @@
 ---
 title: "Editar múltiples imágenes de forma automática en Photoshop"
-author: unknown
+author: srm
 date: 2007-06-25
 category: diseno-grafico
 categoryName: "Diseño gráfico"

@@ -1,6 +1,6 @@
 ---
 title: "Ejemplo de guía para Mapas en juegos tipo Mario 3"
-author: unknown
+author: AXM
 date: 2007-11-02
 category: actionscript-masters
 categoryName: "Actionscript Masters"

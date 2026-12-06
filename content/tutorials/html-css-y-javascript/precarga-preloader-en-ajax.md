@@ -1,6 +1,6 @@
 ---
 title: "Precarga (preloader) en AJAX"
-author: unknown
+author: dave73
 date: 2006-07-20
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

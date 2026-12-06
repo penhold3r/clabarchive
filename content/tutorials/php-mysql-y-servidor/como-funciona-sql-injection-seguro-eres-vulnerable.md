@@ -1,6 +1,6 @@
 ---
 title: "Cómo funciona SQL Injection, seguro eres vulnerable"
-author: unknown
+author: Eljach
 date: 2014-04-22
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

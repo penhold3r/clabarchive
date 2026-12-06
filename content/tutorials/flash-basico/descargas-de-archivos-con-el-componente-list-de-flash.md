@@ -1,6 +1,6 @@
 ---
 title: "Descargas de archivos con el componente List de Flash"
-author: unknown
+author: JCLS
 date: 2008-07-18
 category: flash-basico
 categoryName: "Flash Básico"

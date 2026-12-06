@@ -1,6 +1,6 @@
 ---
 title: "Instalar Laravel en Ubuntu"
-author: unknown
+author: gmlo_89
 date: 2013-12-18
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

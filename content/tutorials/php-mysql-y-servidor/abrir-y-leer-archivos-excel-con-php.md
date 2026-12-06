@@ -1,6 +1,6 @@
 ---
 title: "Abrir y leer archivos Excel con PHP"
-author: unknown
+author: gersonm
 date: 2007-05-07
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

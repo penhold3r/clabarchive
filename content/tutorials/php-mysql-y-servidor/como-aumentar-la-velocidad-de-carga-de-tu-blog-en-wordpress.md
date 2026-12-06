@@ -1,6 +1,6 @@
 ---
 title: "Cómo aumentar la velocidad de carga de tu blog en WordPress"
-author: [Ray]
+author: "[Ray]"
 date: 2009-03-30
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

@@ -1,6 +1,6 @@
 ---
 title: "Estilos dinámicos con Less CSS"
-author: unknown
+author: caotz
 date: 2012-01-15
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

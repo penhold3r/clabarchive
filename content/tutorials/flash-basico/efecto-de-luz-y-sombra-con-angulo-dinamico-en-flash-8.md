@@ -1,6 +1,6 @@
 ---
 title: "Efecto de luz y sombra con ángulo dinámico en Flash 8"
-author: unknown
+author: Yekill
 date: 2007-06-19
 category: flash-basico
 categoryName: "Flash Básico"

@@ -1,6 +1,6 @@
 ---
 title: "Crear una web de clasificados en 3 pasos con OSClass"
-author: unknown
+author: juanramondiaz
 date: 2011-08-18
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

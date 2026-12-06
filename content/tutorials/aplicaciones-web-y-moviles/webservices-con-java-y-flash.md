@@ -1,6 +1,6 @@
 ---
 title: "Webservices con Java y Flash"
-author: unknown
+author: faltantornillos
 date: 2006-01-23
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"

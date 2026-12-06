@@ -1,6 +1,6 @@
 ---
 title: "Crear efecto de fuego real en Photoshop"
-author: unknown
+author: july
 date: 2007-05-08
 category: diseno-grafico
 categoryName: "Diseño gráfico"

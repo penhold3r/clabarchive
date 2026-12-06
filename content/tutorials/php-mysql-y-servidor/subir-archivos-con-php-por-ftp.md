@@ -1,6 +1,6 @@
 ---
 title: "Subir archivos con PHP por FTP"
-author: unknown
+author: Aoyama
 date: 2005-07-17
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

@@ -1,6 +1,6 @@
 ---
 title: "Cómo cambiar los iconos del componente Accordion"
-author: unknown
+author: rubencho176
 date: 2006-08-06
 category: actionscript-masters
 categoryName: "Actionscript Masters"

@@ -1,6 +1,6 @@
 ---
 title: "Crear un socket server con PHP"
-author: unknown
+author: px87
 date: 2011-04-24
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

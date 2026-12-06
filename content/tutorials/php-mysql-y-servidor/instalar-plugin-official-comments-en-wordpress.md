@@ -1,6 +1,6 @@
 ---
 title: "Instalar plugin Official Comments en Wordpress"
-author: unknown
+author: Aoyama
 date: 2007-01-19
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

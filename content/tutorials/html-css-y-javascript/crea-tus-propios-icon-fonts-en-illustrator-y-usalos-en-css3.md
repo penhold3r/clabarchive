@@ -1,6 +1,6 @@
 ---
 title: "Crea tus propios Icon Fonts en Illustrator y úsalos en CSS3"
-author: unknown
+author: Eastmango_
 date: 2014-07-30
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

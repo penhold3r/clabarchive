@@ -1,6 +1,6 @@
 ---
 title: "Efecto de onda elástica con estela en Flash"
-author: unknown
+author: Benutti
 date: 2007-09-06
 category: flash-basico
 categoryName: "Flash Básico"

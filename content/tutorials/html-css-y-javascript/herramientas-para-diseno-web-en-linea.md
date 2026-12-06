@@ -1,6 +1,6 @@
 ---
 title: "Herramientas para diseño web en linea"
-author: unknown
+author: rsibaja
 date: 2006-05-17
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

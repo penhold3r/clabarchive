@@ -1,6 +1,6 @@
 ---
 title: "Cómo poner el fondo transparente de un iframe"
-author: unknown
+author: El Oso Amoroso
 date: 2008-06-10
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

@@ -1,6 +1,6 @@
 ---
 title: "La importancia de DOCTYPE y de validar XHTML y CSS"
-author: unknown
+author: El Oso Amoroso
 date: 2008-06-12
 category: html-css-y-javascript
 categoryName: "HTML, CSS y Javascript"

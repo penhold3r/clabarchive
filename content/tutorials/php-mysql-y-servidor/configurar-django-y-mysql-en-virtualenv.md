@@ -1,6 +1,6 @@
 ---
 title: "Configurar Django y MySQL en VirtualEnv"
-author: unknown
+author: minrockx
 date: 2013-06-03
 category: php-mysql-y-servidor
 categoryName: "PHP, MySQL y Servidor"

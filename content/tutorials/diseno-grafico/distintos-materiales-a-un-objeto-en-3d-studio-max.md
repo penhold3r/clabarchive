@@ -1,6 +1,6 @@
 ---
 title: "Distintos materiales a un objeto en 3D Studio Max"
-author: unknown
+author: CarlosRuminott
 date: 2008-05-07
 category: diseno-grafico
 categoryName: "Diseño gráfico"

@@ -1,6 +1,6 @@
 ---
 title: "Uso de  Flash Remoting, PHP y MySQL con clases"
-author: unknown
+author: Maikel
 date: 2006-04-12
 category: aplicaciones-web-y-moviles
 categoryName: "Aplicaciones web y moviles"
