@@ -1,7 +1,7 @@
 import { createStyleSheet } from "@latty-ds/tokens/configure";
 
 const GOOGLE_FONTS_URL =
-	"https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap";
+	"https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap";
 
 export const tokensCss = createStyleSheet({
 	colors: {
@@ -10,6 +10,7 @@ export const tokensCss = createStyleSheet({
 	},
 	font: {
 		family: GOOGLE_FONTS_URL,
+		heading: "Inter",
 	},
 	theme: "light",
 	overrides: {
@@ -23,5 +24,8 @@ export const tokensCss = createStyleSheet({
 		"color-neutral-700": "#504c47",
 		"color-neutral-800": "#37342f",
 		"color-neutral-900": "#1e1c19",
+		"bg-default": "var(--lt-color-neutral-50)",
+		"bg-surface": "var(--lt-color-white)",
+		"border-radius": "6px",
 	},
 });

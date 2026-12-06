@@ -1,24 +1,15 @@
 pre code.hljs {
-  display: block;
-  overflow-x: auto;
-  padding: 1em
+	display: block;
+	overflow-x: auto;
+	padding: 1em;
 }
 code.hljs {
-  padding: 3px 5px
+	padding: 3px 5px;
 }
-/*!
-  Theme: GitHub
-  Description: Light theme as seen on github.com
-  Author: github.com
-  Maintainer: @Hirse
-  Updated: 2021-05-15
 
-  Outdated base version: https://github.com/primer/github-syntax-light
-  Current colors taken from GitHub's CSS
-*/
 .hljs {
-  color: #24292e;
-  background: #ffffff
+	color: #cdc8c0;
+	background: #1e1c19;
 }
 .hljs-doctag,
 .hljs-keyword,
@@ -27,15 +18,13 @@ code.hljs {
 .hljs-template-variable,
 .hljs-type,
 .hljs-variable.language_ {
-  /* prettylights-syntax-keyword — darkened for 4.5:1 on neutral-100 */
-  color: #cc3745
+	color: #F06223;
 }
 .hljs-title,
 .hljs-title.class_,
 .hljs-title.class_.inherited__,
 .hljs-title.function_ {
-  /* prettylights-syntax-entity */
-  color: #6f42c1
+	color: #8dadbe;
 }
 .hljs-attr,
 .hljs-attribute,
@@ -47,72 +36,51 @@ code.hljs {
 .hljs-selector-attr,
 .hljs-selector-class,
 .hljs-selector-id {
-  /* prettylights-syntax-constant */
-  color: #005cc5
+	color: #a9c4d0;
 }
 .hljs-regexp,
 .hljs-string,
 .hljs-meta .hljs-string {
-  /* prettylights-syntax-string */
-  color: #032f62
+	color: #d4a373;
 }
 .hljs-built_in,
 .hljs-symbol {
-  /* prettylights-syntax-variable — darkened for 4.5:1 on neutral-100 */
-  color: #b74f07
+	color: #e5a06e;
 }
 .hljs-comment,
 .hljs-code,
 .hljs-formula {
-  /* prettylights-syntax-comment — darkened for 4.5:1 on neutral-100 */
-  color: #67707a
+	color: #6b665f;
 }
 .hljs-name,
 .hljs-quote,
 .hljs-selector-tag,
 .hljs-selector-pseudo {
-  /* prettylights-syntax-entity-tag */
-  color: #22863a
+	color: #8dadbe;
 }
 .hljs-subst {
-  /* prettylights-syntax-storage-modifier-import */
-  color: #24292e
+	color: #cdc8c0;
 }
 .hljs-section {
-  /* prettylights-syntax-markup-heading */
-  color: #005cc5;
-  font-weight: bold
+	color: #a9c4d0;
+	font-weight: bold;
 }
 .hljs-bullet {
-  /* prettylights-syntax-markup-list */
-  color: #735c0f
+	color: #a9a39b;
 }
 .hljs-emphasis {
-  /* prettylights-syntax-markup-italic */
-  color: #24292e;
-  font-style: italic
+	color: #cdc8c0;
+	font-style: italic;
 }
 .hljs-strong {
-  /* prettylights-syntax-markup-bold */
-  color: #24292e;
-  font-weight: bold
+	color: #e5e1db;
+	font-weight: bold;
 }
 .hljs-addition {
-  /* prettylights-syntax-markup-inserted */
-  color: #22863a;
-  background-color: #f0fff4
+	color: #8dadbe;
+	background-color: rgba(26, 81, 105, 0.15);
 }
 .hljs-deletion {
-  /* prettylights-syntax-markup-deleted */
-  color: #b31d28;
-  background-color: #ffeef0
-}
-.hljs-char.escape_,
-.hljs-link,
-.hljs-params,
-.hljs-property,
-.hljs-punctuation,
-.hljs-tag {
-  /* purposely ignored */
-  
+	color: #F06223;
+	background-color: rgba(240, 98, 35, 0.1);
 }

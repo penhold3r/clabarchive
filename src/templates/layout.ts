@@ -4,14 +4,30 @@ import { livereloadScript } from "../livereload.js";
 const DEV = process.env.NODE_ENV !== "production";
 const BUST = DEV ? `?v=${Date.now()}` : "";
 
+export interface LayoutOptions {
+	description?: string;
+	split?: string;
+	titleBand?: string;
+	fullBleed?: boolean;
+}
+
 export function layout(
 	title: string,
 	content: string,
-	options?: { description?: string }
+	options?: LayoutOptions
 ): string {
 	const desc =
 		options?.description ||
 		"Archivo de tutoriales de Cristalab, la comunidad latinoamericana de desarrollo web y diseño.";
+
+	const mainContent = options?.split
+		? `<div class="split">
+			<main class="reading" id="main">${content}</main>
+			<aside class="context-panel">${options.split}</aside>
+		</div>`
+		: options?.fullBleed
+			? `<main id="main">${content}</main>`
+			: `<main class="page-content" id="main">${content}</main>`;
 
 	return `<!DOCTYPE html>
 <html lang="es">
@@ -27,39 +43,31 @@ export function layout(
   <style id="lt-tokens">${tokensCss}</style>
   <link rel="stylesheet" href="/static/css/style.css${BUST}">
   <link rel="stylesheet" href="/static/css/hljs.css${BUST}">
-  <script>
-    const saved = localStorage.getItem('lt-theme');
-    if (saved) document.documentElement.setAttribute('data-theme', saved);
-  </script>
 </head>
 <body>
   <a href="#main" class="skip-link">Ir al contenido</a>
-  <lt-header>
-    <a href="/" slot="logo" class="site-title">
-      <lt-text variant="h5" tag="span">ClabArchive</lt-text>
-    </a>
-    <lt-nav slot="content" orientation="horizontal" id="main-nav">
-      <lt-nav-item href="/" label="Inicio"></lt-nav-item>
-      <lt-nav-item href="/categorias" label="Categorías"></lt-nav-item>
-      <lt-nav-item href="/acerca" label="Acerca de"></lt-nav-item>
-    </lt-nav>
-    <button slot="content" class="nav-toggle" aria-label="Menú" aria-expanded="false" onclick="const n=document.getElementById('main-nav');const open=n.classList.toggle('nav-open');this.setAttribute('aria-expanded',open)">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-    </button>
-    <form action="/buscar" method="get" slot="after" class="search-form" role="search" aria-label="Buscar tutoriales">
-      <lt-textfield placeholder="Buscar tutoriales..." name="q" size="sm"></lt-textfield>
-    </form>
-  </lt-header>
 
-  <main class="main-content" id="main">
-    ${content}
-  </main>
+  <header class="utility-bar">
+    <lt-link href="/" class="utility-logo">ClabArchive</lt-link>
+    <nav class="utility-nav" id="main-nav">
+      <lt-link href="/">Inicio</lt-link>
+      <lt-link href="/categorias">Categorías</lt-link>
+      <lt-link href="/acerca">Acerca de</lt-link>
+    </nav>
+    <button class="nav-toggle" aria-label="Menú" aria-expanded="false" onclick="document.getElementById('main-nav').classList.toggle('nav-open');this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')==='false')">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <form action="/buscar" method="get" class="utility-search" role="search" aria-label="Buscar tutoriales">
+      <input type="search" name="q" placeholder="Buscar tutoriales…" autocomplete="off">
+    </form>
+  </header>
+
+  ${options?.titleBand || ""}
+  ${mainContent}
 
   <footer class="site-footer">
-    <lt-text variant="body-sm" class="footer-text">
-      Archivo de <a href="https://www.cristalab.com" target="_blank" rel="noopener">Cristalab.com</a>
-      — Preservando el conocimiento de la comunidad latinoamericana de desarrollo web.
-    </lt-text>
+    <lt-divider></lt-divider>
+    <lt-text variant="caption">Archivo de <a href="https://www.cristalab.com" target="_blank" rel="noopener" class="footer-link">Cristalab.com</a> — Preservando el conocimiento de la comunidad latinoamericana de desarrollo web.</lt-text>
   </footer>
 
   <script type="module" src="/static/js/latty.js${BUST}"></script>
@@ -68,8 +76,9 @@ export function layout(
 </html>`;
 }
 
-function escapeHtml(str: string): string {
-	return str
+export function escapeHtml(str: string): string {
+	if (str == null) return '';
+	return String(str)
 		.replace(/&/g, "&amp;")
 		.replace(/</g, "&lt;")
 		.replace(/>/g, "&gt;")

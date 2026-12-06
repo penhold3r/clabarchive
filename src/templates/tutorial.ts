@@ -2,107 +2,156 @@ import { Marked, type Tokens } from 'marked';
 import { markedHighlight } from 'marked-highlight';
 import hljs from 'highlight.js';
 import type { Tutorial } from '../index.js';
-import { layout } from './layout.js';
+import { layout, escapeHtml } from './layout.js';
+
+interface TocEntry {
+	id: string;
+	text: string;
+	depth: number;
+}
 
 const headingVariant: Record<number, string> = {
-  1: 'h3', 2: 'h4', 3: 'h5', 4: 'h6', 5: 'h6', 6: 'h6'
+	1: 'h3', 2: 'h4', 3: 'h5', 4: 'h6', 5: 'h6', 6: 'h6'
 };
 
+let tocEntries: TocEntry[] = [];
+
+function slugify(text: string): string {
+	return text
+		.toLowerCase()
+		.replace(/<[^>]+>/g, '')
+		.replace(/[^\w\s-]/g, '')
+		.replace(/\s+/g, '-')
+		.replace(/-+/g, '-')
+		.trim();
+}
+
+/* eslint-disable @typescript-eslint/no-explicit-any */
 const renderer = {
-  heading({ tokens, depth }: Tokens.Heading): string {
-    const text = this.parser.parseInline(tokens);
-    const tag = `h${depth}` as const;
-    const variant = headingVariant[depth] || 'h6';
-    return `<lt-text variant="${variant}" tag="${tag}">${text}</lt-text>\n`;
-  },
-  paragraph({ tokens }: Tokens.Paragraph): string {
-    const text = this.parser.parseInline(tokens);
-    const plain = text.replace(/<[^>]+>/g, '').trim();
-    if (/^c[óo]digo\s*:?$/i.test(plain)) {
-      return `<p class="code-label">${plain}</p>\n`;
-    }
-    return `<p>${text}</p>\n`;
-  },
-  link({ href, tokens }: Tokens.Link): string {
-    const text = this.parser.parseInline(tokens);
-    const resolvedHref = href.startsWith('/') ? `https://www.cristalab.com${href}` : href;
-    const isExternal = !resolvedHref.startsWith('/tutorial/') && !resolvedHref.startsWith('/categoria/');
-    if (isExternal) {
-      return `<lt-link href="${resolvedHref}" target="_blank" rel="noopener">${text}</lt-link>`;
-    }
-    return `<lt-link href="${resolvedHref}">${text}</lt-link>`;
-  },
-  image({ href, text }: Tokens.Image): string {
-    const src = href.startsWith('/') ? `https://www.cristalab.com${href}` : href;
-    return `<lt-image src="${src}" alt="${text || ''}" loading="lazy"></lt-image>`;
-  }
+	heading(this: any, { tokens, depth }: Tokens.Heading): string {
+		const text = this.parser.parseInline(tokens);
+		const variant = headingVariant[depth] || 'h6';
+		const id = slugify(text);
+		const plainText = text.replace(/<[^>]+>/g, '').trim();
+		if (depth <= 3 && plainText) {
+			tocEntries.push({ id, text: plainText, depth });
+		}
+		return `<lt-text variant="${variant}" as="h${depth}" id="${id}" class="tutorial-heading">${text}</lt-text>\n`;
+	},
+	paragraph(this: any, { tokens }: Tokens.Paragraph): string {
+		const text = this.parser.parseInline(tokens);
+		return `<lt-text variant="body" as="p" class="tutorial-p">${text}</lt-text>\n`;
+	},
+	link(this: any, { href, tokens }: Tokens.Link): string {
+		const text = this.parser.parseInline(tokens);
+		const resolvedHref = href.startsWith('/') ? `https://www.cristalab.com${href}` : href;
+		return `<a href="${resolvedHref}" target="_blank" rel="noopener" class="tutorial-link">${text}</a>`;
+	},
+	image({ href, text }: Tokens.Image): string {
+		const src = href.startsWith('/') ? `https://www.cristalab.com${href}` : href;
+		return `<img src="${src}" alt="${text || ''}" loading="lazy">`;
+	}
 };
 
 const marked = new Marked(
-  { renderer },
-  markedHighlight({
-    langPrefix: 'hljs language-',
-    highlight(code, lang) {
-      if (lang && hljs.getLanguage(lang)) {
-        return hljs.highlight(code, { language: lang }).value;
-      }
-      return hljs.highlightAuto(code).value;
-    }
-  })
+	{ renderer },
+	markedHighlight({
+		langPrefix: 'hljs language-',
+		highlight(code, lang) {
+			if (lang && hljs.getLanguage(lang)) {
+				return hljs.highlight(code, { language: lang }).value;
+			}
+			return hljs.highlightAuto(code).value;
+		}
+	})
 );
 
 function wrapBareCode(html: string): string {
-  return html.replace(/<p><code>([\s\S]*?)<\/code><\/p>/g, '<pre><code>$1</code></pre>');
+	return html.replace(/<p><code>([\s\S]*?)<\/code><\/p>/g, '<pre><code>$1</code></pre>');
 }
 
-export function tutorialPage(tutorial: Tutorial): string {
-  const htmlContent = wrapBareCode(marked.parse(tutorial.content) as string);
-  const formattedDate = tutorial.date ? formatDate(tutorial.date) : '';
-  const formattedViews = tutorial.views.toLocaleString('es-ES');
+export interface TutorialContext {
+	related: Tutorial[];
+	authorCount: number;
+	totalTutorials: number;
+}
 
-  const content = `
-    <article class="tutorial">
-      <header class="tutorial-header">
-        <lt-text variant="h2" tag="h1">${tutorial.title}</lt-text>
-        <div class="tutorial-meta">
-          <lt-avatar name="${tutorial.author}" size="sm" color="primary"></lt-avatar>
-          <lt-text variant="body-sm" class="meta-text">por ${tutorial.author}</lt-text>
-          <lt-badge variant="primary">${tutorial.categoryName}</lt-badge>
-          ${formattedDate ? `<lt-text variant="body-sm" class="meta-text">${formattedDate}</lt-text>` : ''}
-          <lt-text variant="body-sm" class="meta-text">${formattedViews} visitas</lt-text>
-        </div>
-      </header>
+export function tutorialPage(tutorial: Tutorial, ctx?: TutorialContext): string {
+	tocEntries = [];
+	const htmlContent = wrapBareCode(marked.parse(tutorial.content) as string);
+	const toc = [...tocEntries];
 
-      <lt-divider></lt-divider>
+	const formattedDate = tutorial.date ? formatDate(tutorial.date) : '';
+	const formattedViews = tutorial.views.toLocaleString('es-ES');
 
-      <div class="tutorial-body">
-        ${htmlContent}
-      </div>
+	const titleBand = `
+	<div class="title-band">
+		<div class="title-band-inner">
+			<lt-link href="/categoria/${tutorial.category}" class="title-band-cat"><lt-text variant="overline">${escapeHtml(tutorial.categoryName)}</lt-text></lt-link>
+			<lt-text variant="display-lg" as="h1" class="title-band-title">${escapeHtml(tutorial.title)}</lt-text>
+			<div class="title-band-meta">
+				<lt-text variant="body-sm" class="meta-author">${escapeHtml(tutorial.author)}</lt-text>
+				${formattedDate ? `<lt-text variant="body-sm">${formattedDate}</lt-text>` : ''}
+				<lt-text variant="body-sm" class="meta-views">${formattedViews} vistas</lt-text>
+				${tutorial.originalUrl ? `<a href="${escapeHtml(tutorial.originalUrl)}" target="_blank" rel="noopener" class="meta-original"><lt-text variant="overline">Ver original ↗</lt-text></a>` : ''}
+			</div>
+		</div>
+	</div>`;
 
-      <lt-divider></lt-divider>
+	const tocHtml = toc.length > 0 ? `
+		<div class="ctx-section">
+			<lt-text variant="overline" class="ctx-label">En este tutorial</lt-text>
+			<ol class="ctx-toc">
+				${toc.map((entry, i) => `<li${i === 0 ? ' class="active"' : ''}><lt-link href="#${entry.id}">${escapeHtml(entry.text)}</lt-link></li>`).join('')}
+			</ol>
+		</div>` : '';
 
-      <footer class="tutorial-footer">
-        <lt-link href="/categoria/${tutorial.category}">
-          Volver a ${tutorial.categoryName}
-        </lt-link>
-        <lt-link href="${tutorial.originalUrl}" target="_blank" rel="noopener">
-          Ver original en Cristalab
-        </lt-link>
-      </footer>
-    </article>
-  `;
+	const authorHtml = `
+		<div class="ctx-section">
+			<lt-text variant="overline" class="ctx-label">Autor</lt-text>
+			<lt-surface appearance="filled" class="ctx-author">
+				<lt-avatar shape="square" size="sm" class="ctx-author-avatar">${escapeHtml(String(tutorial.author || '??').substring(0, 2).toUpperCase())}</lt-avatar>
+				<div>
+					<lt-text variant="body" class="ctx-author-name">${escapeHtml(tutorial.author)}</lt-text>
+					${ctx ? `<lt-text variant="caption" class="ctx-author-count">${ctx.authorCount} tutorial${ctx.authorCount !== 1 ? 'es' : ''} en el archivo</lt-text>` : ''}
+				</div>
+			</lt-surface>
+		</div>`;
 
-  return layout(tutorial.title, content, {
-    description: `Tutorial de ${tutorial.categoryName}: ${tutorial.title} por ${tutorial.author}.`
-  });
+	const relatedHtml = ctx && ctx.related.length > 0 ? `
+		<div class="ctx-section">
+			<lt-text variant="overline" class="ctx-label">Relacionados</lt-text>
+			<ul class="ctx-related">
+				${ctx.related.map(r => `<li><lt-link href="/tutorial/${r.category}/${r.slug}">${escapeHtml(r.title)}<lt-text variant="caption" class="ctx-related-views">${r.views.toLocaleString('es-ES')} vistas</lt-text></lt-link></li>`).join('')}
+			</ul>
+		</div>` : '';
+
+	const backLink = `
+		<div class="ctx-section ctx-back">
+			<lt-link href="/categoria/${tutorial.category}" class="ctx-back-link">← ${escapeHtml(tutorial.categoryName)}</lt-link>
+		</div>`;
+
+	const contextPanel = `${tocHtml}${authorHtml}${relatedHtml}${backLink}`;
+
+	const body = `
+		<div class="tutorial-body">
+			${htmlContent}
+		</div>
+	`;
+
+	return layout(tutorial.title, body, {
+		description: `Tutorial de ${tutorial.categoryName}: ${tutorial.title} por ${tutorial.author}.`,
+		titleBand,
+		split: contextPanel
+	});
 }
 
 function formatDate(dateInput: string | Date): string {
-  const months = [
-    'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio',
-    'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'
-  ];
-  const d = dateInput instanceof Date ? dateInput : new Date(dateInput);
-  if (isNaN(d.getTime())) return '';
-  return `${d.getUTCDate()} de ${months[d.getUTCMonth()]} de ${d.getUTCFullYear()}`;
+	const months = [
+		'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio',
+		'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'
+	];
+	const d = dateInput instanceof Date ? dateInput : new Date(dateInput);
+	if (isNaN(d.getTime())) return '';
+	return `${d.getUTCDate()} de ${months[d.getUTCMonth()]} de ${d.getUTCFullYear()}`;
 }

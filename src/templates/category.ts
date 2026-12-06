@@ -1,84 +1,99 @@
 import type { Category, Tutorial } from '../index.js';
-import { layout } from './layout.js';
+import { layout, escapeHtml } from './layout.js';
 
 const PAGE_SIZE = 30;
 
 export function categoryPage(category: Category, tutorials: Tutorial[], page = 1): string {
-  const totalPages = Math.ceil(tutorials.length / PAGE_SIZE);
-  const start = (page - 1) * PAGE_SIZE;
-  const pageTutorials = tutorials.slice(start, start + PAGE_SIZE);
+	const totalPages = Math.ceil(tutorials.length / PAGE_SIZE);
+	const start = (page - 1) * PAGE_SIZE;
+	const pageTutorials = tutorials.slice(start, start + PAGE_SIZE);
 
-  const tutorialCards = pageTutorials.map((t) => `
-    <a href="/tutorial/${t.category}/${t.slug}" class="tutorial-card">
-      <lt-surface elevation="1" appearance="outlined" class="card-surface">
-        <lt-text variant="subtitle" tag="h3">${t.title}</lt-text>
-        <div class="tutorial-meta">
-          <lt-avatar name="${t.author}" size="xs" color="primary"></lt-avatar>
-          <lt-text variant="body-sm" class="meta-text">${t.author}</lt-text>
-          <lt-text variant="body-sm" class="meta-text">${formatViews(t.views)} visitas</lt-text>
-        </div>
-      </lt-surface>
-    </a>
-  `).join('');
+	const rows = pageTutorials.map((t, i) => {
+		const num = String(start + i + 1).padStart(3, '0');
+		const views = t.views.toLocaleString('es-ES');
+		return `
+		<a href="/tutorial/${t.category}/${t.slug}" class="idx-row">
+			<lt-text variant="caption" class="idx-num">${num}</lt-text>
+			<lt-text variant="body" class="idx-title">${escapeHtml(t.title)}</lt-text>
+			<lt-text variant="caption" class="idx-author">${escapeHtml(String(t.author || ''))}</lt-text>
+			<lt-text variant="caption" class="idx-views">${views}</lt-text>
+		</a>`;
+	}).join('');
 
-  const pagination = totalPages > 1 ? `
-    <lt-pagination page="${page}" total-pages="${totalPages}" class="category-pagination"></lt-pagination>
-    <script>
-      document.querySelector('.category-pagination')?.addEventListener('change', (e) => {
-        const p = e.detail.page;
-        location.href = p === 1 ? '/categoria/${category.slug}' : '/categoria/${category.slug}/p/' + p;
-      });
-    </script>
-  ` : '';
+	const pagination = totalPages > 1 ? `
+		<nav class="pagination" aria-label="Páginas">
+			${page > 1 ? `<a href="/categoria/${category.slug}${page > 2 ? '/p/' + (page - 1) : ''}" class="page-link">← Anterior</a>` : ''}
+			<span class="page-info">Página ${page} de ${totalPages}</span>
+			${page < totalPages ? `<a href="/categoria/${category.slug}/p/${page + 1}" class="page-link">Siguiente →</a>` : ''}
+		</nav>
+	` : '';
 
-  const content = `
-    <section class="section">
-      <lt-text variant="h3" tag="h1">${category.name}</lt-text>
-      <lt-text variant="body-lg" class="section-subtitle">${category.count} tutoriales</lt-text>
-      <div class="tutorial-grid">
-        ${tutorialCards}
-      </div>
-      ${pagination}
-    </section>
-  `;
+	const content = `
+		<section class="cat-hero">
+			<div class="cat-hero-inner">
+				<lt-text variant="display-2xl" class="cat-hero-count">${category.count}</lt-text>
+				<lt-text variant="display-xl" as="h1" class="cat-hero-name">${escapeHtml(category.name)}</lt-text>
+				<lt-text variant="body-sm" class="cat-hero-label">tutoriales en el archivo</lt-text>
+			</div>
+		</section>
 
-  return layout(category.name, content, {
-    description: `${category.count} tutoriales de ${category.name} en ClabArchive.`
-  });
+		<section class="idx-section">
+			<div class="idx-section-inner">
+				<div class="idx-head">
+					<lt-text variant="overline">#</lt-text>
+					<lt-text variant="overline">Tutorial</lt-text>
+					<lt-text variant="overline">Autor</lt-text>
+					<lt-text variant="overline">Vistas</lt-text>
+				</div>
+				<div class="idx-list">
+					${rows}
+				</div>
+				${pagination}
+			</div>
+		</section>
+	`;
+
+	return layout(category.name, content, {
+		description: `${category.count} tutoriales de ${category.name} en ClabArchive.`,
+		fullBleed: true
+	});
 }
 
 export function categoriesPage(categories: Category[], byCategory?: Map<string, Tutorial[]>): string {
-  const cards = categories.map((cat) => {
-    const topTutorials = byCategory?.get(cat.slug)?.slice(0, 2) ?? [];
-    const previews = topTutorials.length > 0 ? `
-      <ul class="category-preview">
-        ${topTutorials.map((t) => `<li>${t.title}</li>`).join('')}
-      </ul>
-    ` : '';
+	const categoryBands = categories.map((cat, i) => {
+		const topTutorials = byCategory?.get(cat.slug)?.slice(0, 5) ?? [];
+		const num = String(i + 1).padStart(2, '0');
 
-    return `
-      <a href="/categoria/${cat.slug}" class="category-card">
-        <lt-surface elevation="1" appearance="outlined" class="card-surface">
-          <lt-text variant="h6" tag="h3">${cat.name}</lt-text>
-          ${previews}
-          <lt-badge variant="secondary">${cat.count} tutoriales</lt-badge>
-        </lt-surface>
-      </a>
-    `;
-  }).join('');
+		const tutorialLinks = topTutorials.map((t) =>
+			`<lt-link href="/tutorial/${t.category}/${t.slug}" class="band-tut">${escapeHtml(t.title)}</lt-link>`
+		).join('');
 
-  const content = `
-    <section class="section">
-      <lt-text variant="h3" tag="h1">Categorías</lt-text>
-      <div class="category-grid">
-        ${cards}
-      </div>
-    </section>
-  `;
+		return `
+		<a href="/categoria/${cat.slug}" class="cat-band">
+			<lt-text variant="label" class="band-num">${num}</lt-text>
+			<lt-text variant="h3" class="band-name">${escapeHtml(cat.name)}</lt-text>
+			<lt-text variant="h4" class="band-count">${cat.count}</lt-text>
+			<div class="band-tutorials">${tutorialLinks}</div>
+		</a>`;
+	}).join('');
 
-  return layout('Categorías', content);
-}
+	const totalCount = categories.reduce((acc, c) => acc + c.count, 0);
 
-function formatViews(n: number): string {
-  return n.toLocaleString('es-ES');
+	const content = `
+		<section class="cat-hero">
+			<div class="cat-hero-inner">
+				<lt-text variant="display-2xl" class="cat-hero-count">${categories.length}</lt-text>
+				<lt-text variant="display-xl" as="h1" class="cat-hero-name">Categorías</lt-text>
+				<lt-text variant="body-sm" class="cat-hero-label">${totalCount.toLocaleString('es-ES')} tutoriales en total</lt-text>
+			</div>
+		</section>
+
+		<section class="cat-index">
+			<div class="cat-index-inner">
+				${categoryBands}
+			</div>
+		</section>
+	`;
+
+	return layout('Categorías', content, { fullBleed: true });
 }

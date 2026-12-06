@@ -50,13 +50,14 @@ app.get('/categoria/:slug/p/:page', handleCategory);
 app.get('/categoria/:slug', handleCategory);
 
 function handleCategory(req: express.Request, res: express.Response) {
-  const tutorials = site.byCategory.get(req.params.slug);
-  const category = site.categories.find((c) => c.slug === req.params.slug);
+  const slug = String(req.params.slug);
+  const tutorials = site.byCategory.get(slug);
+  const category = site.categories.find((c) => c.slug === slug);
   if (!tutorials || !category) {
     res.status(404).type('html').send(notFoundPage('Categoría no encontrada', 'Esta categoría no existe en el archivo.'));
     return;
   }
-  const page = Math.max(1, parseInt(req.params.page || req.query.p as string) || 1);
+  const page = Math.max(1, parseInt(String(req.params.page ?? '') || String(req.query.p ?? '')) || 1);
   res.type('html').send(categoryPage(category, tutorials, page));
 }
 
@@ -67,7 +68,10 @@ app.get('/tutorial/:category/:slug', (req, res) => {
     res.status(404).type('html').send(notFoundPage('Tutorial no encontrado', 'Este tutorial no existe en el archivo.'));
     return;
   }
-  res.type('html').send(tutorialPage(tutorial));
+  const catTutorials = site.byCategory.get(tutorial.category) || [];
+  const related = catTutorials.filter(t => t.slug !== tutorial.slug).slice(0, 5);
+  const authorCount = site.tutorials.filter(t => t.author === tutorial.author).length;
+  res.type('html').send(tutorialPage(tutorial, { related, authorCount, totalTutorials: site.tutorials.length }));
 });
 
 app.get('/buscar', (req, res) => {

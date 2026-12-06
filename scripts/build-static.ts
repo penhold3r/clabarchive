@@ -133,9 +133,12 @@ async function build(): Promise<void> {
 
   // Each tutorial
   for (const tutorial of site.tutorials) {
+    const catTutorials = site.byCategory.get(tutorial.category) || [];
+    const related = catTutorials.filter(t => t.slug !== tutorial.slug).slice(0, 5);
+    const authorCount = site.tutorials.filter(t => t.author === tutorial.author).length;
     write(
       path.join(DIST, 'tutorial', tutorial.category, tutorial.slug, 'index.html'),
-      tutorialPage(tutorial)
+      tutorialPage(tutorial, { related, authorCount, totalTutorials: site.tutorials.length })
     );
     pages++;
   }
